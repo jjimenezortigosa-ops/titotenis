@@ -1,458 +1,458 @@
 {
- "updated": "1 dic 2026, 23:55 (Madrid)",
- "matches": [],
- "results": [],
- "news": [],
- "guiones": [
-  {
-   "id": "g-alcaraz-campeon",
-   "title": "Alcaraz, campeón en Turín",
-   "hook": "Salvó tres bolas de set y se llevó las ATP Finals.",
-   "body": "Alcaraz ganó 6-2 7-6(7) a Zverev, suma 14 victorias seguidas y consigue su sexto título de 2026.",
-   "cta": "¿Es el mejor final de temporada posible? Debátelo en TitoTenis y juega a los juegos diarios.",
-   "tags": "#tenis #ATPFinals #Alcaraz #Zverev"
-  },
-  {
-   "id": "g-zverev-grupo",
-   "title": "Zverev, pleno en Turín",
-   "hook": "Cero bolas de rotura concedidas ante Fils.",
-   "body": "Zverev ganó 6-4 7-6(6) y cerró el grupo McEnroe con tres victorias sin perder un set. Espera rival en semifinales.",
-   "cta": "¿Es el favorito al título? Cuéntalo en TitoTenis y juega a los juegos diarios.",
-   "tags": "#tenis #ATPFinals #Zverev #Turin"
-  },
-  {
-   "id": "g-medvedev-tiafoe",
-   "title": "Medvedev, a semifinales",
-   "hook": "15 aces y cero roturas concedidas.",
-   "body": "Medvedev ganó 6-3 6-4 a Tiafoe, salvó las dos bolas de rotura que afrontó y se medirá a Zverev en semifinales.",
-   "cta": "¿Quién llega a la final? Debátelo en TitoTenis y juega a los juegos diarios.",
-   "tags": "#tenis #ATPFinals #Medvedev #Zverev"
-  }
- ],
- "scheduled": [],
- "analisis": [],
- "archivo": [
-  {
-   "id": "sr:76430186",
-   "date": "2026-11-13",
-   "surf": "dura cubierta",
-   "tour": "ATP 250 Estocolmo",
-   "names": [
-    "Fritz",
-    "Musetti"
-   ],
-   "winner": 0,
-   "p1saque": [
-    82,
-    69
-   ],
-   "p2saque": [
-    80,
-    36
-   ],
-   "aces": [
-    7,
-    3
-   ],
-   "df": [
-    1,
-    1
-   ],
-   "bp": [
-    "3/4",
-    "0/0"
-   ],
-   "pts": [
-    57,
-    38
-   ]
-  },
-  {
-   "id": "atpf-zverev-jodar",
-   "date": "2026-11-15",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Zverev",
-    "Jódar"
-   ],
-   "winner": 0,
-   "p1saque": [
-    84,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    10,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    null,
-    null
-   ],
-   "pts": [
-    69,
-    53
-   ]
-  },
-  {
-   "id": "atpf-shelton-fils",
-   "date": "2026-11-15",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Shelton",
-    "Fils"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    12,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    "3/4",
-    null
-   ],
-   "pts": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "atpf-medvedev-cobolli",
-   "date": "2026-11-16",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Medvedev",
-    "Cobolli"
-   ],
-   "winner": 0,
-   "p1saque": [
-    83,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    9,
-    6
-   ],
-   "df": [
-    3,
-    null
-   ],
-   "bp": [
-    "0/0",
-    "dato no disponible"
-   ],
-   "pts": [
-    70,
-    55
-   ]
-  },
-  {
-   "id": "atpf-zverev-shelton",
-   "date": "2026-11-17",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Zverev",
-    "Shelton"
-   ],
-   "winner": 0,
-   "p1saque": [
-    88,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    14,
-    15
-   ],
-   "df": [
-    0,
-    null
-   ],
-   "bp": [
-    "2/6",
-    "0/2"
-   ],
-   "pts": [
-    74,
-    55
-   ]
-  },
-  {
-   "id": "atpf-alcaraz-medvedev",
-   "date": "2026-11-18",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Alcaraz",
-    "Medvedev"
-   ],
-   "winner": 0,
-   "p1saque": [
-    75,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    null,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    "3/4",
-    "0/0"
-   ],
-   "pts": [
-    54,
-    41
-   ]
-  },
-  {
-   "id": "atpf-shelton-jodar",
-   "date": "2026-11-19",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Shelton",
-    "Jódar"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    61,
-    34
-   ],
-   "aces": [
-    14,
-    9
-   ],
-   "df": [
-    1,
-    1
-   ],
-   "bp": [
-    "2/2",
-    "0/1"
-   ],
-   "pts": [
-    94,
-    81
-   ]
-  },
-  {
-   "id": "atpf-alcaraz-cobolli",
-   "date": "2026-11-20",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Alcaraz",
-    "Cobolli"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    null,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    null,
-    null
-   ],
-   "pts": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "atpf-medvedev-tiafoe",
-   "date": "2026-11-20",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Medvedev",
-    "Tiafoe"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    15,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    "2/6",
-    null
-   ],
-   "pts": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "atpf-sf-alcaraz-shelton",
-   "date": "2026-11-21",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Alcaraz",
-    "Shelton"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    12,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    null,
-    null
-   ],
-   "pts": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "atpf-sf-zverev",
-   "date": "2026-11-21",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Zverev",
-    "Medvedev"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    null,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    null,
-    null
-   ],
-   "pts": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "atpf-final",
-   "date": "2026-11-22",
-   "surf": "dura cubierta",
-   "tour": "Nitto ATP Finals",
-   "names": [
-    "Alcaraz",
-    "Zverev"
-   ],
-   "winner": 0,
-   "p1saque": [
-    null,
-    null
-   ],
-   "p2saque": [
-    null,
-    null
-   ],
-   "aces": [
-    null,
-    null
-   ],
-   "df": [
-    null,
-    null
-   ],
-   "bp": [
-    null,
-    null
-   ],
-   "pts": [
-    80,
-    64
-   ]
-  }
- ],
- "today": "2026-12-01",
- "whatsapp": "https://chat.whatsapp.com/B5FhCmECMzB2bAZQ2f7koi?s=cl&p=a&iam=2"
+  "updated": "2 dic 2026, 09:50 (Madrid)",
+  "matches": [],
+  "results": [],
+  "news": [],
+  "guiones": [
+    {
+      "id": "g-alcaraz-campeon",
+      "title": "Alcaraz, campeón en Turín",
+      "hook": "Salvó tres bolas de set y se llevó las ATP Finals.",
+      "body": "Alcaraz ganó 6-2 7-6(7) a Zverev, suma 14 victorias seguidas y consigue su sexto título de 2026.",
+      "cta": "¿Es el mejor final de temporada posible? Debátelo en TitoTenis y juega a los juegos diarios.",
+      "tags": "#tenis #ATPFinals #Alcaraz #Zverev"
+    },
+    {
+      "id": "g-zverev-grupo",
+      "title": "Zverev, pleno en Turín",
+      "hook": "Cero bolas de rotura concedidas ante Fils.",
+      "body": "Zverev ganó 6-4 7-6(6) y cerró el grupo McEnroe con tres victorias sin perder un set. Espera rival en semifinales.",
+      "cta": "¿Es el favorito al título? Cuéntalo en TitoTenis y juega a los juegos diarios.",
+      "tags": "#tenis #ATPFinals #Zverev #Turin"
+    },
+    {
+      "id": "g-medvedev-tiafoe",
+      "title": "Medvedev, a semifinales",
+      "hook": "15 aces y cero roturas concedidas.",
+      "body": "Medvedev ganó 6-3 6-4 a Tiafoe, salvó las dos bolas de rotura que afrontó y se medirá a Zverev en semifinales.",
+      "cta": "¿Quién llega a la final? Debátelo en TitoTenis y juega a los juegos diarios.",
+      "tags": "#tenis #ATPFinals #Medvedev #Zverev"
+    }
+  ],
+  "scheduled": [],
+  "analisis": [],
+  "archivo": [
+    {
+      "id": "sr:76430186",
+      "date": "2026-11-13",
+      "surf": "dura cubierta",
+      "tour": "ATP 250 Estocolmo",
+      "names": [
+        "Fritz",
+        "Musetti"
+      ],
+      "winner": 0,
+      "p1saque": [
+        82,
+        69
+      ],
+      "p2saque": [
+        80,
+        36
+      ],
+      "aces": [
+        7,
+        3
+      ],
+      "df": [
+        1,
+        1
+      ],
+      "bp": [
+        "3/4",
+        "0/0"
+      ],
+      "pts": [
+        57,
+        38
+      ]
+    },
+    {
+      "id": "atpf-zverev-jodar",
+      "date": "2026-11-15",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Zverev",
+        "Jódar"
+      ],
+      "winner": 0,
+      "p1saque": [
+        84,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        10,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        null,
+        null
+      ],
+      "pts": [
+        69,
+        53
+      ]
+    },
+    {
+      "id": "atpf-shelton-fils",
+      "date": "2026-11-15",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Shelton",
+        "Fils"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        12,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        "3/4",
+        null
+      ],
+      "pts": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "atpf-medvedev-cobolli",
+      "date": "2026-11-16",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Medvedev",
+        "Cobolli"
+      ],
+      "winner": 0,
+      "p1saque": [
+        83,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        9,
+        6
+      ],
+      "df": [
+        3,
+        null
+      ],
+      "bp": [
+        "0/0",
+        "dato no disponible"
+      ],
+      "pts": [
+        70,
+        55
+      ]
+    },
+    {
+      "id": "atpf-zverev-shelton",
+      "date": "2026-11-17",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Zverev",
+        "Shelton"
+      ],
+      "winner": 0,
+      "p1saque": [
+        88,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        14,
+        15
+      ],
+      "df": [
+        0,
+        null
+      ],
+      "bp": [
+        "2/6",
+        "0/2"
+      ],
+      "pts": [
+        74,
+        55
+      ]
+    },
+    {
+      "id": "atpf-alcaraz-medvedev",
+      "date": "2026-11-18",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Alcaraz",
+        "Medvedev"
+      ],
+      "winner": 0,
+      "p1saque": [
+        75,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        null,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        "3/4",
+        "0/0"
+      ],
+      "pts": [
+        54,
+        41
+      ]
+    },
+    {
+      "id": "atpf-shelton-jodar",
+      "date": "2026-11-19",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Shelton",
+        "Jódar"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        61,
+        34
+      ],
+      "aces": [
+        14,
+        9
+      ],
+      "df": [
+        1,
+        1
+      ],
+      "bp": [
+        "2/2",
+        "0/1"
+      ],
+      "pts": [
+        94,
+        81
+      ]
+    },
+    {
+      "id": "atpf-alcaraz-cobolli",
+      "date": "2026-11-20",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Alcaraz",
+        "Cobolli"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        null,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        null,
+        null
+      ],
+      "pts": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "atpf-medvedev-tiafoe",
+      "date": "2026-11-20",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Medvedev",
+        "Tiafoe"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        15,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        "2/6",
+        null
+      ],
+      "pts": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "atpf-sf-alcaraz-shelton",
+      "date": "2026-11-21",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Alcaraz",
+        "Shelton"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        12,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        null,
+        null
+      ],
+      "pts": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "atpf-sf-zverev",
+      "date": "2026-11-21",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Zverev",
+        "Medvedev"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        null,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        null,
+        null
+      ],
+      "pts": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "atpf-final",
+      "date": "2026-11-22",
+      "surf": "dura cubierta",
+      "tour": "Nitto ATP Finals",
+      "names": [
+        "Alcaraz",
+        "Zverev"
+      ],
+      "winner": 0,
+      "p1saque": [
+        null,
+        null
+      ],
+      "p2saque": [
+        null,
+        null
+      ],
+      "aces": [
+        null,
+        null
+      ],
+      "df": [
+        null,
+        null
+      ],
+      "bp": [
+        null,
+        null
+      ],
+      "pts": [
+        80,
+        64
+      ]
+    }
+  ],
+  "today": "2026-12-02",
+  "whatsapp": "https://chat.whatsapp.com/B5FhCmECMzB2bAZQ2f7koi?s=cl&p=a&iam=2"
 }
