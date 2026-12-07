@@ -144,7 +144,12 @@ def borrador(titular):
     return ("Crea un cartel vertical 9:16 de noticia deportiva, estilo TimeToTennis: "
             "fondo oscuro con colores intensos, tipografia grande y llamativa, "
             "foto realista de los protagonistas, logo TimeToTennis abajo. "
-            "Titular principal: " + titular)
+            "Titular principal: " + titular + "\n"
+            "Si la noticia da para ello, haz 2-4 imagenes (portada, dato clave, "
+            "contexto) con el mismo estilo.\n"
+            "Descripcion para TikTok: 2-3 frases breves y directas con lo esencial "
+            "(solo datos verificados) + 5-8 hashtags (#tenis #futbol #TimeToTennis "
+            "+ jugador/equipo/competicion).")
 
 
 def enviar(topic, titulo, mensaje, enlace):

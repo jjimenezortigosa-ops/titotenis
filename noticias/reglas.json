@@ -2,7 +2,7 @@
   "_nota": "El programa lee todos los titulares. Importancia = puntos_por_medio x medios distintos que cuentan la misma noticia + bonus_portada si abre la portada de algun medio + extra por palabras (tope_palabras, no obligatorias) - penalizaciones. Sube el umbral para recibir menos avisos.",
   "umbral": 11,
   "minimo_medios": 2,
-  "maximo_avisos_al_dia": 8,
+  "maximo_avisos_al_dia": 4,
   "horas_silencio": [
     0,
     7
@@ -23,7 +23,7 @@
     "record": 3,
     "lesion": 3,
     "lesionado": 3,
-    "baja": 2,
+    "baja": 3,
     "operado": 3,
     "retira": 3,
     "retirada": 3,
@@ -67,7 +67,18 @@
     "australian open": 3,
     "masters 1000": 3,
     "atp finals": 3,
-    "copa davis": 3
+    "copa davis": 3,
+    "yamal": 4,
+    "bellingham": 4,
+    "mbappe": 4,
+    "haaland": 3,
+    "vinicius": 3,
+    "pedri": 3,
+    "descartado": 3,
+    "se pierde": 3,
+    "resultado": 1,
+    "remonta": 2,
+    "elimina": 2
   },
   "palabras_que_restan": {
     "rumor": -3,
@@ -78,14 +89,22 @@
     "horoscopo": -5,
     "apuestas": -4,
     "pronostico": -3,
-    "previa": -2,
+    "previa": -4,
     "como ver": -4,
-    "donde ver": -4
+    "donde ver": -4,
+    "alineaciones": -6,
+    "alineacion": -6,
+    "once probable": -6,
+    "posible once": -6,
+    "convocatoria": -3,
+    "horario": -4,
+    "cuando juega": -4
   },
   "puntos_por_medio": 3,
   "posiciones_portada": 5,
   "bonus_portada": 3,
   "tope_palabras": 4,
   "tope_medios": 6,
-  "maximo_avisos_por_ejecucion": 3
+  "maximo_avisos_por_ejecucion": 3,
+  "_nota_volumen": "Pocos avisos entre semana, mas en fin de semana y dias de Champions. Se prefieren resultados al terminar el partido, lesiones y bajas de ultima hora de estrellas; se penalizan alineaciones y previas."
 }
