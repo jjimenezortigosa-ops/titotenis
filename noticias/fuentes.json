@@ -1,19 +1,57 @@
 {
-  "_nota": "Lista de feeds RSS que vigila el programa. Si uno falla, el registro de la ejecucion lo indica y el resto sigue funcionando. Para quitar o anadir una fuente, edita esta lista.",
+  "_nota": "Lista de feeds RSS que vigila el programa. Si uno falla, el registro de la ejecucion lo indica y el resto sigue funcionando. Para quitar o anadir una fuente, edita esta lista. Sport.es se quito: su web bloquea a los programas automaticos (error 406).",
   "fuentes": [
-    {"nombre": "Marca", "url": "https://www.marca.com/rss/googlenews/portada.xml"},
-    {"nombre": "AS", "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/"},
-    {"nombre": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/feed/rss/home"},
-    {"nombre": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/feed/rss/futbol"},
-    {"nombre": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/feed/rss/tenis"},
-    {"nombre": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/feed/rss/motor"},
-    {"nombre": "Sport", "url": "https://www.sport.es/es/rss/last-news/news.xml"},
-    {"nombre": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"},
-    {"nombre": "Sky Sports", "url": "https://www.skysports.com/rss/12040"},
-    {"nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q=tenis+when:1h&hl=es&gl=ES&ceid=ES:es"},
-    {"nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q=Alcaraz+OR+Sinner+OR+Djokovic+when:1h&hl=es&gl=ES&ceid=ES:es"},
-    {"nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q=f%C3%BAtbol+when:1h&hl=es&gl=ES&ceid=ES:es"},
-    {"nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q=F%C3%B3rmula+1+OR+MotoGP+when:1h&hl=es&gl=ES&ceid=ES:es"},
-    {"nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q=selecci%C3%B3n+espa%C3%B1ola+when:1h&hl=es&gl=ES&ceid=ES:es"}
+    {
+      "nombre": "Marca",
+      "url": "https://www.marca.com/rss/googlenews/portada.xml"
+    },
+    {
+      "nombre": "AS",
+      "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/"
+    },
+    {
+      "nombre": "Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/feed/rss/home"
+    },
+    {
+      "nombre": "Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/feed/rss/futbol"
+    },
+    {
+      "nombre": "Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/feed/rss/tenis"
+    },
+    {
+      "nombre": "Mundo Deportivo",
+      "url": "https://www.mundodeportivo.com/feed/rss/motor"
+    },
+    {
+      "nombre": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"
+    },
+    {
+      "nombre": "Sky Sports",
+      "url": "https://www.skysports.com/rss/12040"
+    },
+    {
+      "nombre": "Google Noticias",
+      "url": "https://news.google.com/rss/search?q=tenis+when:1h&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "nombre": "Google Noticias",
+      "url": "https://news.google.com/rss/search?q=Alcaraz+OR+Sinner+OR+Djokovic+when:1h&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "nombre": "Google Noticias",
+      "url": "https://news.google.com/rss/search?q=f%C3%BAtbol+when:1h&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "nombre": "Google Noticias",
+      "url": "https://news.google.com/rss/search?q=F%C3%B3rmula+1+OR+MotoGP+when:1h&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "nombre": "Google Noticias",
+      "url": "https://news.google.com/rss/search?q=selecci%C3%B3n+espa%C3%B1ola+when:1h&hl=es&gl=ES&ceid=ES:es"
+    }
   ]
 }

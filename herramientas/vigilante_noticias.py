@@ -114,7 +114,7 @@ def puntuar_grupo(grupo, reglas):
     portada = max((reglas["bonus_portada"] if i["pos"] < reglas["posiciones_portada"] else 0)
                   for i in grupo["items"])
     palabras = max(puntuar(i["titulo"], reglas) for i in grupo["items"])
-    return reglas["puntos_por_medio"] * len(medios) + portada + palabras, medios
+    return reglas["puntos_por_medio"] * min(len(medios), reglas["tope_medios"]) + portada + palabras, medios
 
 
 def agrupar(items):
@@ -165,8 +165,24 @@ def cargar_estado(ruta, hoy):
     if e.get("dia") != hoy:
         e["dia"], e["enviadas_hoy"] = hoy, 0
     limite = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
-    e["vistos"] = {k: v for k, v in e["vistos"].items() if v >= limite}
+    vistos = {}
+    for k, v in e["vistos"].items():
+        v = v if isinstance(v, dict) else {"t": v, "tk": []}
+        if v["t"] >= limite:
+            vistos[k] = v
+    e["vistos"] = vistos
     return e
+
+
+def ya_avisada(grupo, estado):
+    """True si esta noticia (aunque con otras palabras) ya se aviso hace poco."""
+    for k, v in estado["vistos"].items():
+        if k == clave(grupo):
+            return True
+        comun = len(grupo["tk"] & set(v["tk"]))
+        if comun >= 3 and comun / (len(v["tk"]) or 1) >= 0.4:
+            return True
+    return False
 
 
 def main():
@@ -208,8 +224,10 @@ def main():
     enviados = 0
     for puntos, g, medios in candidatas:
         k = clave(g)
-        if k in estado["vistos"]:
+        if ya_avisada(g, estado):
             continue
+        if enviados >= reglas["maximo_avisos_por_ejecucion"]:
+            break
         if estado["enviadas_hoy"] >= reglas["maximo_avisos_al_dia"]:
             print("Limite diario de avisos alcanzado.")
             break
@@ -221,7 +239,7 @@ def main():
             print("   (no envio: falta NTFY_TOPIC o modo --sin-enviar)")
         else:
             enviar(topic, mejor["titulo"], mensaje, mejor["enlace"])
-        estado["vistos"][k] = ahora.isoformat()
+        estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
         estado["enviadas_hoy"] += 1
         enviados += 1
 
