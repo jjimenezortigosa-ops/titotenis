@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Vigilante de noticias deportivas.
 
-Lee feeds RSS/Atom, puntua los titulares con reglas simples (sin IA, no gasta
-tokens), agrupa los que hablan de lo mismo y avisa al movil solo cuando:
-  - la noticia llega al umbral de importancia, y
-  - la cuentan al menos N medios distintos (verificacion cruzada).
+Lee TODOS los titulares de los feeds RSS/Atom (sin IA, no gasta tokens), agrupa
+los que hablan de lo mismo y decide la importancia por lo que hace la prensa:
+  - cuantos medios distintos cuentan la misma noticia (verificacion cruzada),
+  - si abre la portada de algun medio (primeros titulares de su feed),
+  - un pequeno extra por palabras importantes (no son obligatorias).
+Avisa al movil solo si la noticia llega al umbral y la cuentan N medios o mas.
 
 Uso: python3 -I vigilante_noticias.py fuentes.json reglas.json estado.json [--sin-enviar]
 Variable de entorno: NTFY_TOPIC (nombre secreto del canal de avisos en ntfy.sh).
@@ -61,7 +63,7 @@ def texto_de(el, *nombres):
 
 
 def leer_feed(contenido, nombre):
-    """Devuelve lista de dicts {titulo, enlace, fecha, medio} de un RSS o Atom."""
+    """Devuelve lista de dicts {titulo, enlace, fecha, medio, pos} de un RSS o Atom."""
     raiz = ET.fromstring(contenido)
     items = []
     for it in raiz.iter("item"):
@@ -82,7 +84,10 @@ def leer_feed(contenido, nombre):
                       "enlace": enlace.get("href", "") if enlace is not None else "",
                       "fecha": fecha(texto_de(it, atom + "updated", atom + "published")),
                       "medio": nombre})
-    return [i for i in items if i["titulo"]]
+    items = [i for i in items if i["titulo"]]
+    for pos, i in enumerate(items):
+        i["pos"] = pos
+    return items
 
 
 def descargar(url):
@@ -92,13 +97,24 @@ def descargar(url):
 
 
 def puntuar(titulo, reglas):
+    """Extra por palabras importantes (tope) menos penalizaciones por titulares basura."""
     t = " " + normalizar(titulo) + " "
-    puntos = 0
-    for tabla in (reglas["palabras"], reglas["palabras_que_restan"]):
-        for palabra, valor in tabla.items():
-            if re.search(r"\b" + re.escape(normalizar(palabra).strip()), t):
-                puntos += valor
-    return puntos
+    extra = resta = 0
+    for palabra, valor in reglas["palabras"].items():
+        if re.search(r"\b" + re.escape(normalizar(palabra).strip()), t):
+            extra += valor
+    for palabra, valor in reglas["palabras_que_restan"].items():
+        if re.search(r"\b" + re.escape(normalizar(palabra).strip()), t):
+            resta += valor
+    return min(extra, reglas["tope_palabras"]) + resta
+
+
+def puntuar_grupo(grupo, reglas):
+    medios = sorted({i["medio"] for i in grupo["items"]})
+    portada = max((reglas["bonus_portada"] if i["pos"] < reglas["posiciones_portada"] else 0)
+                  for i in grupo["items"])
+    palabras = max(puntuar(i["titulo"], reglas) for i in grupo["items"])
+    return reglas["puntos_por_medio"] * len(medios) + portada + palabras, medios
 
 
 def agrupar(items):
@@ -184,8 +200,7 @@ def main():
     estado = cargar_estado(ruta_estado, ahora_madrid.date().isoformat())
     candidatas = []
     for g in agrupar(items):
-        medios = sorted({i["medio"] for i in g["items"]})
-        puntos = max(puntuar(i["titulo"], reglas) for i in g["items"]) + min(len(medios) - 1, 3)
+        puntos, medios = puntuar_grupo(g, reglas)
         if len(medios) >= reglas["minimo_medios"] and puntos >= reglas["umbral"]:
             candidatas.append((puntos, g, medios))
     candidatas.sort(key=lambda c: -c[0])
@@ -198,7 +213,7 @@ def main():
         if estado["enviadas_hoy"] >= reglas["maximo_avisos_al_dia"]:
             print("Limite diario de avisos alcanzado.")
             break
-        mejor = max(g["items"], key=lambda i: puntuar(i["titulo"], reglas))
+        mejor = min(g["items"], key=lambda i: i["pos"])
         mensaje = (f"Confirmada por: {', '.join(medios)}  (puntos: {puntos})\n\n"
                    f"Prompt para ChatGPT:\n{borrador(mejor['titulo'])}")
         print(f"AVISO [{puntos}] {mejor['titulo']}  <- {', '.join(medios)}")
