@@ -1,0 +1,39 @@
+name: Vigilante de noticias
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      sin_enviar:
+        description: 'Probar sin enviar avisos al movil'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: vigilante-noticias
+  cancel-in-progress: false
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: estado-noticias
+          path: estado
+      - name: Vigilar noticias
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          EXTRA=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.sin_enviar }}" = "true" ]; then EXTRA="--sin-enviar"; fi
+          python3 -I herramientas/vigilante_noticias.py noticias/fuentes.json noticias/reglas.json estado/estado.json $EXTRA
+      - name: Guardar estado (solo si hubo avisos)
+        working-directory: estado
+        run: |
+          git config user.name "titotenis-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add estado.json
+          git diff --cached --quiet || (git commit -m "Estado vigilante de noticias" && git push)
