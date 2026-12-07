@@ -140,13 +140,25 @@ def clave(grupo):
     return hashlib.sha1(base.encode()).hexdigest()[:16]
 
 
-def borrador(titular):
-    return ("Crea un cartel vertical 9:16 de noticia deportiva, estilo TimeToTennis: "
-            "fondo oscuro con colores intensos, tipografia grande y llamativa, "
-            "foto realista de los protagonistas, logo TimeToTennis abajo. "
+def elegir_estilo(estilos, estado):
+    """Rota estilos: evita los ultimos usados y prefiere los marcados como buenos."""
+    usados = estado.setdefault("estilos_usados", [])
+    lista = estilos["estilos"]
+    rend = estilos.get("rendimiento", {})
+    libres = [e for e in lista if e["nombre"] not in usados[-3:]] or lista
+    # los que mejor rinden pesan doble
+    pool = libres + [e for e in libres if rend.get(e["nombre"], 0) > 0]
+    e = pool[int(hashlib.sha1(datetime.now().isoformat().encode()).hexdigest(), 16) % len(pool)]
+    usados.append(e["nombre"])
+    del usados[:-6]
+    return e
+
+
+def borrador(titular, estilo):
+    return (f"Crea un {estilo['texto']}, marca TimeToTennis (logo abajo). "
             "Titular principal: " + titular + "\n"
-            "Si la noticia da para ello, haz 2-4 imagenes (portada, dato clave, "
-            "contexto) con el mismo estilo.\n"
+            "Si la noticia da para ello, haz 2-4 imagenes del mismo estilo "
+            "(portada, dato clave, contexto).\n"
             "Descripcion para TikTok: 2-3 frases breves y directas con lo esencial "
             "(solo datos verificados) + 5-8 hashtags (#tenis #futbol #TimeToTennis "
             "+ jugador/equipo/competicion).")
@@ -195,6 +207,8 @@ def main():
     sin_enviar = "--sin-enviar" in sys.argv
     fuentes = json.load(open(args[0], encoding="utf-8"))["fuentes"]
     reglas = json.load(open(args[1], encoding="utf-8"))
+    estilos = json.load(open(os.path.join(os.path.dirname(os.path.abspath(args[1])),
+                                          "estilos.json"), encoding="utf-8"))
     ruta_estado = args[2]
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     ahora = datetime.now(timezone.utc)
@@ -237,18 +251,21 @@ def main():
             print("Limite diario de avisos alcanzado.")
             break
         mejor = min(g["items"], key=lambda i: i["pos"])
-        mensaje = (f"Confirmada por: {', '.join(medios)}  (puntos: {puntos})\n\n"
-                   f"Prompt para ChatGPT:\n{borrador(mejor['titulo'])}")
+        estilo = elegir_estilo(estilos, estado)
+        mensaje = (f"Confirmada por: {', '.join(medios)}  (puntos: {puntos})\n"
+                   f"Estilo: {estilo['nombre']}\n\n"
+                   f"Prompt para ChatGPT:\n{borrador(mejor['titulo'], estilo)}")
         print(f"AVISO [{puntos}] {mejor['titulo']}  <- {', '.join(medios)}")
         if sin_enviar or not topic:
             print("   (no envio: falta NTFY_TOPIC o modo --sin-enviar)")
         else:
             enviar(topic, mejor["titulo"], mensaje, mejor["enlace"])
-        estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
-        estado["enviadas_hoy"] += 1
+        if not (sin_enviar or not topic):
+            estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
+            estado["enviadas_hoy"] += 1
         enviados += 1
 
-    if enviados:
+    if enviados and not (sin_enviar or not topic):
         with open(ruta_estado, "w", encoding="utf-8") as f:
             json.dump(estado, f, ensure_ascii=False, indent=1)
     print(f"Avisos esta ejecucion: {enviados}")
