@@ -217,6 +217,7 @@ def ya_avisada(grupo, estado):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     sin_enviar = "--sin-enviar" in sys.argv
+    forzar = "--forzar" in sys.argv  # prueba: manda la mejor noticia sin mirar umbral ni tope
     fuentes = json.load(open(args[0], encoding="utf-8"))["fuentes"]
     reglas = json.load(open(args[1], encoding="utf-8"))
     estilos = json.load(open(os.path.join(os.path.dirname(os.path.abspath(args[1])),
@@ -252,7 +253,7 @@ def main():
         if any(d in normalizar(i["titulo"]) for i in g["items"] for d in
                (normalizar(x) for x in reglas.get("titulos_descartados", []))):
             continue
-        if len(medios) >= reglas["minimo_medios"] and puntos >= reglas["umbral"]:
+        if len(medios) >= reglas["minimo_medios"] and puntos >= (0 if forzar else reglas["umbral"]):
             candidatas.append((puntos, g, medios))
     candidatas.sort(key=lambda c: -c[0])
 
@@ -266,14 +267,14 @@ def main():
     enviados = 0
     for puntos, g, medios in candidatas:
         k = clave(g)
-        if ya_avisada(g, estado):
+        if ya_avisada(g, estado) and not forzar:
             continue
-        if enviados >= reglas["maximo_avisos_por_ejecucion"]:
+        if enviados >= (1 if forzar else reglas["maximo_avisos_por_ejecucion"]):
             break
         dep = deporte(min(g["items"], key=lambda i: i["pos"])["titulo"])
-        if dia_partido and dep in deportes_hoy:
+        if dia_partido and dep in deportes_hoy and not forzar:
             continue
-        if estado["enviadas_hoy"] >= tope_dia:
+        if estado["enviadas_hoy"] >= tope_dia and not forzar:
             print("Limite diario de avisos alcanzado.")
             break
         mejor = min(g["items"], key=lambda i: i["pos"])
@@ -286,7 +287,7 @@ def main():
             print("   (no envio: falta NTFY_TOPIC o modo --sin-enviar)")
         else:
             enviar(topic, mejor["titulo"], mensaje, mejor["enlace"])
-        if not (sin_enviar or not topic):
+        if not (sin_enviar or not topic or forzar):
             estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
             estado["enviadas_hoy"] += 1
             deportes_hoy.add(dep)
@@ -299,7 +300,7 @@ def main():
             del cola[:-20]
         enviados += 1
 
-    if enviados and not (sin_enviar or not topic):
+    if enviados and not (sin_enviar or not topic or forzar):
         with open(ruta_estado, "w", encoding="utf-8") as f:
             json.dump(estado, f, ensure_ascii=False, indent=1)
     print(f"Avisos esta ejecucion: {enviados}")

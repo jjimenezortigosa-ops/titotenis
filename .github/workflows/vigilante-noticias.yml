@@ -8,6 +8,10 @@ on:
         description: 'Probar sin enviar avisos al movil'
         type: boolean
         default: true
+      forzar:
+        description: 'Prueba: mandar la mejor noticia ahora sin mirar umbral ni tope'
+        type: boolean
+        default: false
       aviso_prueba:
         description: 'Mandar solo un aviso de prueba al movil'
         type: boolean
@@ -37,6 +41,7 @@ jobs:
           fi
           EXTRA=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.sin_enviar }}" = "true" ]; then EXTRA="--sin-enviar"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.forzar }}" = "true" ]; then EXTRA="--forzar"; fi
           python3 -I herramientas/vigilante_noticias.py noticias/fuentes.json noticias/reglas.json estado/estado.json $EXTRA
       - name: Guardar estado (solo si hubo avisos)
         working-directory: estado
