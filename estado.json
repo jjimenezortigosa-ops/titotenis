@@ -1,1 +1,42 @@
-{"vistos": {}, "dia": "", "enviadas_hoy": 0}
+{
+ "vistos": {
+  "a5c18555f28ae391": {
+   "t": "2026-12-08T06:25:29.161487+00:00",
+   "tk": [
+    "champions",
+    "clasico",
+    "contra",
+    "emery",
+    "enrique",
+    "luis",
+    "round",
+    "segundo",
+    "unai"
+   ]
+  },
+  "31047399b2d6f9c1": {
+   "t": "2026-12-08T06:25:29.161487+00:00",
+   "tk": [
+    "madrid",
+    "real",
+    "todopoderoso"
+   ]
+  },
+  "7d73667dcf2c883b": {
+   "t": "2026-12-08T06:25:29.161487+00:00",
+   "tk": [
+    "barca",
+    "city",
+    "objetivo",
+    "persistente"
+   ]
+  }
+ },
+ "dia": "2026-12-08",
+ "enviadas_hoy": 3,
+ "estilos_usados": [
+  "Portada de revista",
+  "Ultima hora",
+  "Marcador de TV"
+ ]
+}
