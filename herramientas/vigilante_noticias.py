@@ -154,6 +154,16 @@ def elegir_estilo(estilos, estado):
     return e
 
 
+def deporte(titulo):
+    t = normalizar(titulo)
+    for nombre, pals in (("tenis", ["tenis", "alcaraz", "sinner", "djokovic", "nadal", "atp", "wta", "grand slam", "copa davis"]),
+                         ("motor", ["f1", "formula 1", "verstappen", "motogp", "marquez", "alonso", "gran premio"]),
+                         ("baloncesto", ["nba", "acb", "euroliga", "baloncesto"])):
+        if any(p in t for p in pals):
+            return nombre
+    return "futbol"
+
+
 def borrador(titular, estilo):
     return (f"Crea un {estilo['texto']}, marca TimeToTennis (logo abajo). "
             "Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave "
@@ -234,7 +244,8 @@ def main():
     items = [i for i in items if i["fecha"] is None or i["fecha"] >= limite]
     print(f"{len(items)} titulares recientes de {len(fuentes) - fallos}/{len(fuentes)} fuentes")
 
-    estado = cargar_estado(ruta_estado, ahora_madrid.date().isoformat())
+    hoy = ahora_madrid.date().isoformat()
+    estado = cargar_estado(ruta_estado, hoy)
     candidatas = []
     for g in agrupar(items):
         puntos, medios = puntuar_grupo(g, reglas)
@@ -245,6 +256,13 @@ def main():
             candidatas.append((puntos, g, medios))
     candidatas.sort(key=lambda c: -c[0])
 
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(args[1])), "dias_de_partido.json"), encoding="utf-8") as fp:
+            dia_partido = hoy in json.load(fp).get("fechas", [])
+    except (OSError, ValueError):
+        dia_partido = False
+    tope_dia = reglas["maximo_avisos_dia_de_partido"] if dia_partido else reglas["maximo_avisos_al_dia"]
+    deportes_hoy = set(estado.get("deportes_hoy", [])) if estado.get("dia") == hoy else set()
     enviados = 0
     for puntos, g, medios in candidatas:
         k = clave(g)
@@ -252,7 +270,10 @@ def main():
             continue
         if enviados >= reglas["maximo_avisos_por_ejecucion"]:
             break
-        if estado["enviadas_hoy"] >= reglas["maximo_avisos_al_dia"]:
+        dep = deporte(min(g["items"], key=lambda i: i["pos"])["titulo"])
+        if dia_partido and dep in deportes_hoy:
+            continue
+        if estado["enviadas_hoy"] >= tope_dia:
             print("Limite diario de avisos alcanzado.")
             break
         mejor = min(g["items"], key=lambda i: i["pos"])
@@ -268,6 +289,8 @@ def main():
         if not (sin_enviar or not topic):
             estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
             estado["enviadas_hoy"] += 1
+            deportes_hoy.add(dep)
+            estado["deportes_hoy"] = sorted(deportes_hoy)
         enviados += 1
 
     if enviados and not (sin_enviar or not topic):

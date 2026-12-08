@@ -129,5 +129,7 @@
     "apuestas",
     "cuotas",
     "horoscopo"
-  ]
+  ],
+  "maximo_avisos_dia_de_partido": 2,
+  "_nota_dias": "Dia normal: hasta 4 avisos. Dia de Champions o de Liga del Barca/Madrid (ver dias_de_partido.json): hasta 2, de deportes distintos."
 }
