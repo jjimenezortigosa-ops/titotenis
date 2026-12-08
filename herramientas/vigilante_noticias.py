@@ -236,6 +236,9 @@ def main():
     candidatas = []
     for g in agrupar(items):
         puntos, medios = puntuar_grupo(g, reglas)
+        if any(d in normalizar(i["titulo"]) for i in g["items"] for d in
+               (normalizar(x) for x in reglas.get("titulos_descartados", []))):
+            continue
         if len(medios) >= reglas["minimo_medios"] and puntos >= reglas["umbral"]:
             candidatas.append((puntos, g, medios))
     candidatas.sort(key=lambda c: -c[0])

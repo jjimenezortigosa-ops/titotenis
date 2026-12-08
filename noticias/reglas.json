@@ -106,5 +106,28 @@
   "tope_palabras": 4,
   "tope_medios": 6,
   "maximo_avisos_por_ejecucion": 3,
-  "_nota_volumen": "Pocos avisos entre semana, mas en fin de semana y dias de Champions. Se prefieren resultados al terminar el partido, lesiones y bajas de ultima hora de estrellas; se penalizan alineaciones y previas."
+  "_nota_volumen": "Pocos avisos entre semana, mas en fin de semana y dias de Champions. Se prefieren resultados al terminar el partido, lesiones y bajas de ultima hora de estrellas; se penalizan alineaciones y previas.",
+  "titulos_descartados": [
+    "como ver",
+    "donde ver",
+    "dónde ver",
+    "cómo ver",
+    "en vivo",
+    "gratis",
+    "streaming",
+    "online",
+    "a que hora",
+    "a qué hora",
+    "horario",
+    "canal",
+    "por tv",
+    "en directo",
+    "alineaciones",
+    "once probable",
+    "pronostico",
+    "pronóstico",
+    "apuestas",
+    "cuotas",
+    "horoscopo"
+  ]
 }
