@@ -176,9 +176,9 @@ def borrador(titular, estilo):
             "(tema, jugador/equipo, competicion, #ParaTi #FYP).")
 
 
-def enviar(topic, titulo, mensaje, enlace):
-    cuerpo = json.dumps({"topic": topic, "title": titulo, "message": mensaje,
-                         "click": enlace or None, "priority": 4, "tags": ["tennis"]}).encode()
+def enviar(topic, titulo, mensaje, enlace, prioridad=4, etiquetas=("tennis",)):
+    cuerpo = json.dumps({"topic": topic, "title": titulo, "message": mensaje, "markdown": True,
+                         "click": enlace or None, "priority": prioridad, "tags": list(etiquetas)}).encode()
     req = urllib.request.Request("https://ntfy.sh/", data=cuerpo,
                                  headers={"Content-Type": "application/json", **UA})
     urllib.request.urlopen(req, timeout=15).read()
@@ -192,7 +192,7 @@ def cargar_estado(ruta, hoy):
         e = {}
     e.setdefault("vistos", {})
     if e.get("dia") != hoy:
-        e["dia"], e["enviadas_hoy"] = hoy, 0
+        e["dia"], e["enviadas_hoy"], e["info_hoy"] = hoy, 0, 0
     limite = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
     vistos = {}
     for k, v in e["vistos"].items():
@@ -279,14 +279,14 @@ def main():
             break
         mejor = min(g["items"], key=lambda i: i["pos"])
         estilo = elegir_estilo(estilos, estado)
-        mensaje = (f"Confirmada por: {', '.join(medios)}  (puntos: {puntos})\n"
+        mensaje = (f"**IMPORTANTE** - confirmada por: {', '.join(medios)}  (puntos: {puntos})\n"
                    f"Estilo: {estilo['nombre']}\n\n"
                    f"Prompt para ChatGPT:\n{borrador(mejor['titulo'], estilo)}")
         print(f"AVISO [{puntos}] {mejor['titulo']}  <- {', '.join(medios)}")
         if sin_enviar or not topic:
             print("   (no envio: falta NTFY_TOPIC o modo --sin-enviar)")
         else:
-            enviar(topic, mejor["titulo"], mensaje, mejor["enlace"])
+            enviar(topic, "\u2b50 " + mejor["titulo"], mensaje, mejor["enlace"], 5, ("star",))
         if not (sin_enviar or not topic or forzar):
             estado["vistos"][k] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
             estado["enviadas_hoy"] += 1
@@ -303,6 +303,37 @@ def main():
     if enviados and not (sin_enviar or not topic or forzar):
         with open(ruta_estado, "w", encoding="utf-8") as f:
             json.dump(estado, f, ensure_ascii=False, indent=1)
+
+    # Nivel informativo: noticias normales (2+ medios) sin post; llegan en silencio y con tope diario
+    if not forzar:
+        info_min = reglas.get("umbral_informativo", 9)
+        tope_info = reglas.get("maximo_informativas_al_dia", 12)
+        enviadas_info = estado.get("info_hoy", 0) if estado.get("dia") == hoy else 0
+        cand_info = []
+        for g in agrupar(items):
+            pts, med = puntuar_grupo(g, reglas)
+            if len(med) >= reglas["minimo_medios"] and info_min <= pts < reglas["umbral"]:
+                cand_info.append((pts, g, med))
+        cand_info.sort(key=lambda c: -c[0])
+        for pts, g, med in cand_info:
+            if enviadas_info >= tope_info or ya_avisada(g, estado):
+                continue
+            if any(d in normalizar(i["titulo"]) for i in g["items"] for d in
+                   (normalizar(x) for x in reglas.get("titulos_descartados", []))):
+                continue
+            mj = min(g["items"], key=lambda i: i["pos"])
+            print(f"INFO [{pts}] {mj['titulo']}")
+            if not (sin_enviar or not topic):
+                enviar(topic, mj["titulo"], f"Noticia ({', '.join(med)}, puntos {pts})", mj["enlace"], 3, ("newspaper",))
+                estado["vistos"][clave(g)] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
+                enviadas_info += 1
+                enviados_info_nuevos = True
+        if not (sin_enviar or not topic):
+            estado["info_hoy"] = enviadas_info
+            estado["dia"] = hoy
+            if enviadas_info:
+                with open(ruta_estado, "w", encoding="utf-8") as f:
+                    json.dump(estado, f, ensure_ascii=False, indent=1)
     print(f"Avisos esta ejecucion: {enviados}")
     if fallos == len(fuentes):
         sys.exit("Ninguna fuente respondio")
