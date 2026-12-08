@@ -30,5 +30,11 @@
       "texto": "cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo"
     }
   ],
-  "rendimiento": {}
+  "rendimiento": {},
+  "guia_javier": {
+    "titulo": "Dos niveles: frase epica corta arriba (p.ej. EL LEON VUELVE A RUGIR) y subtitulo con el dato debajo (ABU DHABI SE RINDE A MAX). El protagonista es el ganador, no la remontada.",
+    "descripcion": "Titulo en mayusculas con emojis + 1-2 frases breves + pregunta final al publico + hashtags (tema, jugador/equipo, competicion, #F1TikTok/#TikTokFutbol, #ParaTi #FYP).",
+    "imagenes": "Serie con el mismo estilo; escudos y logos reales de los equipos; buscar datos y records en la web antes de crear el post.",
+    "gancho": "Si es video, empezar con el marcador y un texto en pantalla con pregunta."
+  }
 }

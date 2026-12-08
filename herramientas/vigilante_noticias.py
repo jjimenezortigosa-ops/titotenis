@@ -156,12 +156,14 @@ def elegir_estilo(estilos, estado):
 
 def borrador(titular, estilo):
     return (f"Crea un {estilo['texto']}, marca TimeToTennis (logo abajo). "
-            "Titular principal: " + titular + "\n"
+            "Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave "
+            "(protagonista = el ganador). Escudos y logos reales de los equipos. "
+            "Tema de partida: " + titular + "\n"
             "Si la noticia da para ello, haz 2-4 imagenes del mismo estilo "
             "(portada, dato clave, contexto).\n"
-            "Descripcion para TikTok: 2-3 frases breves y directas con lo esencial "
-            "(solo datos verificados) + 5-8 hashtags (#tenis #futbol #TimeToTennis "
-            "+ jugador/equipo/competicion).")
+            "Descripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial "
+            "(solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags "
+            "(tema, jugador/equipo, competicion, #ParaTi #FYP).")
 
 
 def enviar(topic, titulo, mensaje, enlace):
