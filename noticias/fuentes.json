@@ -52,14 +52,6 @@
     {
       "nombre": "Marca Tenis",
       "url": "https://www.marca.com/rss/googlenews/tenis.xml"
-    },
-    {
-      "nombre": "Punto de Break",
-      "url": "https://www.puntodebreak.com/feed"
-    },
-    {
-      "nombre": "Tenisweb",
-      "url": "https://www.tenisweb.com/feed/"
     }
   ]
 }
