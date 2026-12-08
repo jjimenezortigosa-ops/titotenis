@@ -291,6 +291,12 @@ def main():
             estado["enviadas_hoy"] += 1
             deportes_hoy.add(dep)
             estado["deportes_hoy"] = sorted(deportes_hoy)
+            cola = estado.setdefault("cola", [])
+            cola.append({"id": hashlib.sha1(k.encode()).hexdigest()[:10], "t": ahora.isoformat(),
+                         "titular": mejor["titulo"], "enlace": mejor["enlace"], "medios": list(medios),
+                         "estilo": estilo["nombre"], "prompt": borrador(mejor["titulo"], estilo),
+                         "estado": "pendiente"})
+            del cola[:-20]
         enviados += 1
 
     if enviados and not (sin_enviar or not topic):
