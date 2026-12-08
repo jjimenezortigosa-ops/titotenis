@@ -1,1 +1,21 @@
-{"vistos": {}, "dia": "", "enviadas_hoy": 0}
+{
+ "vistos": {
+  "a703fab815d34142": {
+   "t": "2026-12-08T08:25:09.511275+00:00",
+   "tk": [
+    "antes",
+    "baraja",
+    "barca",
+    "destitucion",
+    "funes",
+    "malaga",
+    "visita"
+   ]
+  }
+ },
+ "dia": "2026-12-08",
+ "enviadas_hoy": 1,
+ "estilos_usados": [
+  "Dato impactante"
+ ]
+}
