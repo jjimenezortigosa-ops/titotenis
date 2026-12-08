@@ -8,6 +8,10 @@ on:
         description: 'Probar sin enviar avisos al movil'
         type: boolean
         default: true
+      aviso_prueba:
+        description: 'Mandar solo un aviso de prueba al movil'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -27,6 +31,10 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.aviso_prueba }}" = "true" ]; then
+            curl -sS -H "Title: Aviso de prueba TitoTenis" -H "Priority: high" -d "El vigilante funciona. Este aviso sale por ntfy, igual que los de noticias." "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+            echo "aviso de prueba enviado"; exit 0
+          fi
           EXTRA=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.sin_enviar }}" = "true" ]; then EXTRA="--sin-enviar"; fi
           python3 -I herramientas/vigilante_noticias.py noticias/fuentes.json noticias/reglas.json estado/estado.json $EXTRA
