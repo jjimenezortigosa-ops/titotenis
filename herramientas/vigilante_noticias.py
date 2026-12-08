@@ -315,8 +315,9 @@ def main():
             if len(med) >= reglas["minimo_medios"] and info_min <= pts < reglas["umbral"]:
                 cand_info.append((pts, g, med))
         cand_info.sort(key=lambda c: -c[0])
+        nuevas_info = 0
         for pts, g, med in cand_info:
-            if enviadas_info >= tope_info or ya_avisada(g, estado):
+            if enviadas_info >= tope_info or nuevas_info >= reglas.get('maximo_informativas_por_ejecucion', 1) or ya_avisada(g, estado):
                 continue
             if any(d in normalizar(i["titulo"]) for i in g["items"] for d in
                    (normalizar(x) for x in reglas.get("titulos_descartados", []))):
@@ -327,6 +328,7 @@ def main():
                 enviar(topic, mj["titulo"], f"Noticia ({', '.join(med)}, puntos {pts})", mj["enlace"], 3, ("newspaper",))
                 estado["vistos"][clave(g)] = {"t": ahora.isoformat(), "tk": sorted(g["tk"])[:12]}
                 enviadas_info += 1
+                nuevas_info += 1
                 enviados_info_nuevos = True
         if not (sin_enviar or not topic):
             estado["info_hoy"] = enviadas_info
