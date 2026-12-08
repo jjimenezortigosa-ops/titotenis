@@ -1,6 +1,6 @@
 {
   "_nota": "El programa lee todos los titulares. Importancia = puntos_por_medio x medios distintos que cuentan la misma noticia + bonus_portada si abre la portada de algun medio + extra por palabras (tope_palabras, no obligatorias) - penalizaciones. Sube el umbral para recibir menos avisos.",
-  "umbral": 11,
+  "umbral": 14,
   "minimo_medios": 2,
   "maximo_avisos_al_dia": 4,
   "horas_silencio": [

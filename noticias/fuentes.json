@@ -1,5 +1,5 @@
 {
-  "_nota": "Lista de feeds RSS que vigila el programa. Si uno falla, el registro de la ejecucion lo indica y el resto sigue funcionando. Para quitar o anadir una fuente, edita esta lista. Sport.es se quito: su web bloquea a los programas automaticos (error 406).",
+  "_nota": "Lista de feeds RSS que vigila el programa. Si uno falla, el registro de la ejecucion lo indica y el resto sigue funcionando. Para quitar o anadir una fuente, edita esta lista. Sport.es se quito: su web bloquea a los programas automaticos (error 406). Las busquedas de tenis de Google Noticias se quitaron: daban error 429 (demasiadas peticiones desde los servidores de GitHub).",
   "fuentes": [
     {
       "nombre": "Marca",
@@ -35,14 +35,6 @@
     },
     {
       "nombre": "Google Noticias",
-      "url": "https://news.google.com/rss/search?q=tenis+when:1h&hl=es&gl=ES&ceid=ES:es"
-    },
-    {
-      "nombre": "Google Noticias",
-      "url": "https://news.google.com/rss/search?q=Alcaraz+OR+Sinner+OR+Djokovic+when:1h&hl=es&gl=ES&ceid=ES:es"
-    },
-    {
-      "nombre": "Google Noticias",
       "url": "https://news.google.com/rss/search?q=f%C3%BAtbol+when:1h&hl=es&gl=ES&ceid=ES:es"
     },
     {
@@ -52,6 +44,22 @@
     {
       "nombre": "Google Noticias",
       "url": "https://news.google.com/rss/search?q=selecci%C3%B3n+espa%C3%B1ola+when:1h&hl=es&gl=ES&ceid=ES:es"
+    },
+    {
+      "nombre": "AS Tenis",
+      "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/tenis/portada/"
+    },
+    {
+      "nombre": "Marca Tenis",
+      "url": "https://www.marca.com/rss/googlenews/tenis.xml"
+    },
+    {
+      "nombre": "Punto de Break",
+      "url": "https://www.puntodebreak.com/feed"
+    },
+    {
+      "nombre": "Tenisweb",
+      "url": "https://www.tenisweb.com/feed/"
     }
   ]
 }
