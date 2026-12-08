@@ -11,11 +11,181 @@
     "malaga",
     "visita"
    ]
+  },
+  "96b8eab3d80df283": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "2027",
+    "abrir",
+    "conjunta",
+    "elige",
+    "eventos",
+    "formula",
+    "milan",
+    "oficial",
+    "presentacion",
+    "presentara",
+    "sede",
+    "sera"
+   ]
+  },
+  "069ae1046c9ab051": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "imparable",
+    "lider",
+    "madrid",
+    "real",
+    "sigue"
+   ]
+  },
+  "1adfc301f2b1d573": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "arrolla",
+    "barca",
+    "city",
+    "duelo",
+    "killers",
+    "league",
+    "manchester",
+    "youth"
+   ]
+  },
+  "58b1c5af62b771a0": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "cerro",
+    "colapinto",
+    "concluyo",
+    "decimo",
+    "dhabi",
+    "ensayos",
+    "formula",
+    "franco",
+    "postemporada",
+    "puesto",
+    "sexto",
+    "termino"
+   ]
+  },
+  "8cd4dad198de70ed": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "barca",
+    "doblete",
+    "edicion",
+    "historico",
+    "iniesta",
+    "soliss",
+    "tercera"
+   ]
+  },
+  "39165550c026e11d": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "david",
+    "espana",
+    "goleada",
+    "liderato",
+    "luce",
+    "macedonia",
+    "norte",
+    "novoa",
+    "refuerza",
+    "triunfo"
+   ]
+  },
+  "1d415643190f7131": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "centimetros",
+    "cristiano",
+    "desata",
+    "locura",
+    "qatar",
+    "queda"
+   ]
+  },
+  "7f46b40fb828d857": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "barbie",
+    "entra",
+    "messi",
+    "universo"
+   ]
+  },
+  "0d0e7467949d1660": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "ahora",
+    "champions",
+    "cuenta",
+    "pasado",
+    "paso",
+    "quot",
+    "simeone"
+   ]
+  },
+  "e9581c79977ad714": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "cara",
+    "coco",
+    "contigo",
+    "estar",
+    "femenino",
+    "gauff",
+    "gusto",
+    "icono",
+    "misma",
+    "nueva",
+    "nuevo",
+    "poder"
+   ]
+  },
+  "6d22542b50a99106": {
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "tk": [
+    "bache",
+    "bien",
+    "camino",
+    "defender",
+    "identidad",
+    "importante",
+    "koke",
+    "nuestra",
+    "salir",
+    "senala",
+    "volver"
+   ]
   }
  },
  "dia": "2026-12-08",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Dato impactante"
- ]
+  "Dato impactante",
+  "Marcador de TV"
+ ],
+ "deportes_hoy": [
+  "motor"
+ ],
+ "cola": [
+  {
+   "id": "a4b6ff81b5",
+   "t": "2026-12-08T18:57:49.745590+00:00",
+   "titular": "La Fórmula 1 elige Milán para la presentación conjunta de la temporada 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjhiYjFyMXl5QldJd2dpSTdlNll6QVAzTVlHTTVCa2xBRVJZMTQ4emJVTVN5QzJxdDNqbjF3S0c3VndNaFNfdlVEM2dDbGVjd0U0cnZ4TEJFQklIT1JYNm52a0xGMC1FNDBUekVCZVlENUxFeHFyRGtBLW9OQmJDU2VKV1B6MDl2Smc1aGsyVW1IbEdzN1B0bUF3S0FHUEs0RXRUbWhaOUcyWEltWE9aZEhOV1JUYTRpVk9ubUhXcEdpdw?oc=5",
+   "medios": [
+    "617 News",
+    "Ambito",
+    "AutoHebdoSport"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 elige Milán para la presentación conjunta de la temporada 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  }
+ ],
+ "info_hoy": 10
 }
