@@ -160,15 +160,42 @@
     "senala",
     "volver"
    ]
+  },
+  "e3b2daa51b97512f": {
+   "t": "2026-12-09T17:53:24.894641+00:00",
+   "tk": [
+    "arbitrales",
+    "asegura",
+    "ataque",
+    "athletic",
+    "durisimo",
+    "grandeza",
+    "madrid",
+    "mide",
+    "quejas",
+    "real",
+    "responde",
+    "respuesta"
+   ]
+  },
+  "5417deca8f413229": {
+   "t": "2026-12-09T17:53:24.894641+00:00",
+   "tk": [
+    "atletico",
+    "deja",
+    "migajas"
+   ]
   }
  },
- "dia": "2026-12-08",
- "enviadas_hoy": 2,
+ "dia": "2026-12-09",
+ "enviadas_hoy": 1,
  "estilos_usados": [
   "Dato impactante",
-  "Marcador de TV"
+  "Marcador de TV",
+  "Ilustracion cartoon"
  ],
  "deportes_hoy": [
+  "futbol",
   "motor"
  ],
  "cola": [
@@ -185,7 +212,23 @@
    "estilo": "Marcador de TV",
    "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 elige Milán para la presentación conjunta de la temporada 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "26f3521aa0",
+   "t": "2026-12-09T17:53:24.894641+00:00",
+   "titular": "El Athletic responde al Real Madrid por sus quejas arbitrales",
+   "enlace": "https://as.com/futbol/el-athletic-responde-al-real-madrid-por-sus-quejas-arbitrales-f202612-n/",
+   "medios": [
+    "AS",
+    "Diario de Navarra",
+    "El Debate",
+    "Estadio Deportivo",
+    "Marca"
+   ],
+   "estilo": "Ilustracion cartoon",
+   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Athletic responde al Real Madrid por sus quejas arbitrales\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 10
+ "info_hoy": 1
 }
