@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "a703fab815d34142": {
-   "t": "2026-12-08T08:25:09.511275+00:00",
-   "tk": [
-    "antes",
-    "baraja",
-    "barca",
-    "destitucion",
-    "funes",
-    "malaga",
-    "visita"
-   ]
-  },
   "96b8eab3d80df283": {
    "t": "2026-12-08T18:57:49.745590+00:00",
    "tk": [
@@ -198,14 +186,64 @@
     "vender",
     "vinicius"
    ]
+  },
+  "7ff8d71a03c95873": {
+   "t": "2026-12-11T15:44:30.987295+00:00",
+   "tk": [
+    "deportivo",
+    "director",
+    "encuentra",
+    "ficha",
+    "mallorca",
+    "marques",
+    "nuevo",
+    "ortells",
+    "pedro",
+    "relevo"
+   ]
+  },
+  "7e0fb464a88c4cb6": {
+   "t": "2026-12-11T15:44:30.987295+00:00",
+   "tk": [
+    "christian",
+    "doha",
+    "final",
+    "hora",
+    "imga",
+    "jugar",
+    "mundial",
+    "qatar",
+    "regresa",
+    "sorpresa",
+    "ultima"
+   ]
+  },
+  "4e4bcdd766da86cf": {
+   "t": "2026-12-11T15:44:30.987295+00:00",
+   "tk": [
+    "anuncio",
+    "confirmo",
+    "correr",
+    "cuando",
+    "dejara",
+    "fecha",
+    "formula",
+    "historico",
+    "piloto",
+    "retiro",
+    "sorprendio",
+    "todos"
+   ]
   }
  },
- "dia": "2026-12-10",
- "enviadas_hoy": 0,
+ "dia": "2026-12-11",
+ "enviadas_hoy": 2,
  "estilos_usados": [
   "Dato impactante",
   "Marcador de TV",
-  "Ilustracion cartoon"
+  "Ilustracion cartoon",
+  "Portada de revista",
+  "Dato impactante"
  ],
  "deportes_hoy": [
   "futbol",
@@ -240,6 +278,36 @@
    ],
    "estilo": "Ilustracion cartoon",
    "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Athletic responde al Real Madrid por sus quejas arbitrales\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "96e395f24e",
+   "t": "2026-12-11T15:44:30.987295+00:00",
+   "titular": "Pedro Marques, nuevo director deportivo del RCD Mallorca",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGktUjR4aC1wNDlDQV9NM0s1ZGcxZ2xmakhHTlp6ZHdoaHFPeFlfclNSVVVvSndpY0tkakV6NkQ4NGR3X054ZTZWUDdOcHJ2d2ZsSHN4OGNzcVY3UDhaSjh1MXN6YV9ncVE3b3pTbm41bnhsWXJHOHNsR0o0dGxIS1ZuVFNQOUI0VEEwY2tPVG9JMEtVMWc?oc=5",
+   "medios": [
+    "AS",
+    "Diario AS",
+    "Diario de Mallorca",
+    "RCD Mallorca",
+    "Ultima Hora"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Pedro Marques, nuevo director deportivo del RCD Mallorca\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "6666f4acde",
+   "t": "2026-12-11T15:44:30.987295+00:00",
+   "titular": "Sorpresa de última hora: Imga regresa a Qatar para la final",
+   "enlace": "https://as.com/futbol/seleccion/sorpresa-de-ultima-hora-imga-regresa-a-qatar-para-la-final-f202612-n/",
+   "medios": [
+    "AS",
+    "BeritaJejaring.co.id",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Sorpresa de última hora: Imga regresa a Qatar para la final\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
   }
  ],
