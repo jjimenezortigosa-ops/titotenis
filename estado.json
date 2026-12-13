@@ -1,43 +1,5 @@
 {
  "vistos": {
-  "e3b2daa51b97512f": {
-   "t": "2026-12-09T17:53:24.894641+00:00",
-   "tk": [
-    "arbitrales",
-    "asegura",
-    "ataque",
-    "athletic",
-    "durisimo",
-    "grandeza",
-    "madrid",
-    "mide",
-    "quejas",
-    "real",
-    "responde",
-    "respuesta"
-   ]
-  },
-  "5417deca8f413229": {
-   "t": "2026-12-09T17:53:24.894641+00:00",
-   "tk": [
-    "atletico",
-    "deja",
-    "migajas"
-   ]
-  },
-  "9f787cc372f90b14": {
-   "t": "2026-12-10T07:24:34.145323+00:00",
-   "tk": [
-    "desvela",
-    "dispuesto",
-    "enero",
-    "florentino",
-    "gonzalez",
-    "paco",
-    "vender",
-    "vinicius"
-   ]
-  },
   "7ff8d71a03c95873": {
    "t": "2026-12-11T15:44:30.987295+00:00",
    "tk": [
@@ -102,20 +64,52 @@
     "mundial",
     "rivales"
    ]
+  },
+  "c1bbd067a6839b13": {
+   "t": "2026-12-13T10:20:38.247809+00:00",
+   "tk": [
+    "alcaraz",
+    "brasileno",
+    "exhibicion",
+    "guto",
+    "miguel",
+    "partido",
+    "paulo",
+    "vence"
+   ]
+  },
+  "483134730de140bb": {
+   "t": "2026-12-13T10:20:38.247809+00:00",
+   "tk": [
+    "aficion",
+    "argentina",
+    "campeon",
+    "central",
+    "clausura",
+    "coronarse",
+    "euforia",
+    "penaltis",
+    "plate",
+    "river",
+    "rosario",
+    "tanda"
+   ]
   }
  },
- "dia": "2026-12-12",
- "enviadas_hoy": 0,
+ "dia": "2026-12-13",
+ "enviadas_hoy": 1,
  "estilos_usados": [
   "Dato impactante",
   "Marcador de TV",
   "Ilustracion cartoon",
   "Portada de revista",
-  "Dato impactante"
+  "Dato impactante",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
-  "motor"
+  "motor",
+  "tenis"
  ],
  "cola": [
   {
@@ -176,6 +170,20 @@
    ],
    "estilo": "Dato impactante",
    "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Sorpresa de última hora: Imga regresa a Qatar para la final\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "1defd4b6de",
+   "t": "2026-12-13T10:20:38.247809+00:00",
+   "titular": "Alcaraz vence al brasileño Guto Miguel en un partido de exhibición",
+   "enlace": "https://www.marca.com/tenis/2026/12/13/alcaraz-vence-brasileno-guto-miguel.html",
+   "medios": [
+    "AS Tenis",
+    "Marca",
+    "Marca Tenis"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Alcaraz vence al brasileño Guto Miguel en un partido de exhibición\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
   }
  ],
