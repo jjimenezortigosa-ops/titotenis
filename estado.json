@@ -1,53 +1,5 @@
 {
  "vistos": {
-  "7ff8d71a03c95873": {
-   "t": "2026-12-11T15:44:30.987295+00:00",
-   "tk": [
-    "deportivo",
-    "director",
-    "encuentra",
-    "ficha",
-    "mallorca",
-    "marques",
-    "nuevo",
-    "ortells",
-    "pedro",
-    "relevo"
-   ]
-  },
-  "7e0fb464a88c4cb6": {
-   "t": "2026-12-11T15:44:30.987295+00:00",
-   "tk": [
-    "christian",
-    "doha",
-    "final",
-    "hora",
-    "imga",
-    "jugar",
-    "mundial",
-    "qatar",
-    "regresa",
-    "sorpresa",
-    "ultima"
-   ]
-  },
-  "4e4bcdd766da86cf": {
-   "t": "2026-12-11T15:44:30.987295+00:00",
-   "tk": [
-    "anuncio",
-    "confirmo",
-    "correr",
-    "cuando",
-    "dejara",
-    "fecha",
-    "formula",
-    "historico",
-    "piloto",
-    "retiro",
-    "sorprendio",
-    "todos"
-   ]
-  },
   "f704c7ead3d2454c": {
    "t": "2026-12-12T07:53:36.413520+00:00",
    "tk": [
@@ -94,17 +46,64 @@
     "rosario",
     "tanda"
    ]
+  },
+  "a67607b1fdf2d9fb": {
+   "t": "2026-12-14T17:18:38.435199+00:00",
+   "tk": [
+    "2027",
+    "acogera",
+    "alcoraz",
+    "disputara",
+    "enero",
+    "espana",
+    "femenina",
+    "final",
+    "huesca",
+    "jugara",
+    "rozas",
+    "sede"
+   ]
+  },
+  "a77e54a66f085fc1": {
+   "t": "2026-12-14T17:18:38.435199+00:00",
+   "tk": [
+    "adriano",
+    "anos",
+    "batallas",
+    "elegido",
+    "federacion",
+    "futbol",
+    "galliani",
+    "italia",
+    "italiana",
+    "nuevo",
+    "presidente"
+   ]
+  },
+  "f4b0e31b0a185f7d": {
+   "t": "2026-12-14T17:18:38.435199+00:00",
+   "tk": [
+    "2026",
+    "croci",
+    "eloi",
+    "gomez",
+    "ideal",
+    "mbodji",
+    "mundial",
+    "once",
+    "sub17"
+   ]
   }
  },
- "dia": "2026-12-13",
- "enviadas_hoy": 1,
+ "dia": "2026-12-14",
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Dato impactante",
-  "Marcador de TV",
   "Ilustracion cartoon",
   "Portada de revista",
   "Dato impactante",
-  "Ultima hora"
+  "Ultima hora",
+  "Duelo cara a cara",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -184,6 +183,37 @@
    ],
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Alcaraz vence al brasileño Guto Miguel en un partido de exhibición\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "c5f6912472",
+   "t": "2026-12-14T17:18:38.435199+00:00",
+   "titular": "Huesca será la sede de la final de la Supercopa de España femenina",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFB1M0lyZWZjNnlmaWtRcXdab0VVeTBGRS1rNFphRGZOdU01d2MzX3o1c3l2QjZJMXBPLVhnTG5xX1VZWHg5NW5qTG5VNXI5SDRZcHBWWmQ3S2VUbGdZM3ltbkEydkxiVGlvZlQzb0plbmswb3FhSDcwbkQ4ekJleTJhYjVBZ1ZNemVibkwwUWphX2g2UUHSAZYBQVVfeXFMUGRzNk5aMDl0b1p3Mzc0V0owQ0ZuakwyalVFSi1kSFhZcFlFdmNuTmRxbkpPOUN4WUZmU2ViZUhkS3BJN3hROGFZalhaSXFxVEdaWTYxM3pwaEl0dHI3YkZVcFRNRzh4NXkzMjFGaE5sTm1nTFpmVm12NTg3SGx2eVBkandJTmNvX05BeDdQTUZGZjdwd2Rn?oc=5",
+   "medios": [
+    "COPE",
+    "Cadena SER",
+    "El Periódico",
+    "Europa Press"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Huesca será la sede de la final de la Supercopa de España femenina\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "ef949c9a6d",
+   "t": "2026-12-14T17:18:38.435199+00:00",
+   "titular": "Adriano Galliani, elegido nuevo presidente de la Federación Italiana de Fútbol",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUWMyc3NIR3JCcXJCa05DLVo4cnlDRkxCOVo5ZGI3WXY1U3VzVXVsV1ZZM2NXMTRIVEhpTmpzV2dxYVUxT2Q5X3dWak1QeFNyaFFvazF5djkxUk45RFdBaGxsRG9aQVBhaTktS09WMTdjdTBvT01lTF9IaUF1am5yNUx4V0QzMFAtb2I0RzdGX1d3M2xKYXpmb20xWGlqdEp1TlFrTHFlRVFVQzBuVkd1cmxlc0dFdG5OQXB3WDhfeUJlZkMtLTFMeE4wU19FSmw3OWQ2MmZ6UktiQklxY2c?oc=5",
+   "medios": [
+    "Europa Press",
+    "Houston Chronicle",
+    "Marca",
+    "Mundo Deportivo",
+    "Seattle Post-Intelligencer"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Adriano Galliani, elegido nuevo presidente de la Federación Italiana de Fútbol\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
   }
  ],
