@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "c1bbd067a6839b13": {
-   "t": "2026-12-13T10:20:38.247809+00:00",
-   "tk": [
-    "alcaraz",
-    "brasileno",
-    "exhibicion",
-    "guto",
-    "miguel",
-    "partido",
-    "paulo",
-    "vence"
-   ]
-  },
-  "483134730de140bb": {
-   "t": "2026-12-13T10:20:38.247809+00:00",
-   "tk": [
-    "aficion",
-    "argentina",
-    "campeon",
-    "central",
-    "clausura",
-    "coronarse",
-    "euforia",
-    "penaltis",
-    "plate",
-    "river",
-    "rosario",
-    "tanda"
-   ]
-  },
   "a67607b1fdf2d9fb": {
    "t": "2026-12-14T17:18:38.435199+00:00",
    "tk": [
@@ -110,17 +80,62 @@
     "pase",
     "real"
    ]
+  },
+  "90fb64f423455076": {
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "tk": [
+    "dean",
+    "derecha",
+    "huijsen",
+    "lesionado",
+    "rodilla"
+   ]
+  },
+  "7f07032c2d3714b5": {
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "tk": [
+    "adios",
+    "enero",
+    "huijsen",
+    "lesionado"
+   ]
+  },
+  "bc1cbb120a51a745": {
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "tk": [
+    "2027",
+    "futbol",
+    "gianni",
+    "infantino",
+    "manda",
+    "mensaje",
+    "mundial",
+    "playa",
+    "salvador",
+    "sede",
+    "sera"
+   ]
+  },
+  "32ec13cbc0e67599": {
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "tk": [
+    "jueves",
+    "medicas",
+    "pedri",
+    "pruebas",
+    "somete"
+   ]
   }
  },
  "dia": "2026-12-16",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 3,
  "estilos_usados": [
-  "Ilustracion cartoon",
-  "Portada de revista",
-  "Dato impactante",
   "Ultima hora",
   "Duelo cara a cara",
-  "Portada de revista"
+  "Portada de revista",
+  "Cartel neon",
+  "Marcador de TV",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -232,7 +247,49 @@
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Adriano Galliani, elegido nuevo presidente de la Federación Italiana de Fútbol\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "8550a861ac",
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "titular": "¡Huijsen, lesionado en la rodilla!",
+   "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
+   "medios": [
+    "Antena 3 Noticias",
+    "MARCA",
+    "Marca"
+   ],
+   "estilo": "Cartel neon",
+   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: ¡Huijsen, lesionado en la rodilla!\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "4827eb7b69",
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "titular": "Huijsen, adiós hasta enero",
+   "enlace": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/",
+   "medios": [
+    "AS",
+    "Diario AS",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Huijsen, adiós hasta enero\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "472fc12d0d",
+   "t": "2026-12-16T17:38:05.507068+00:00",
+   "titular": "El Salvador será sede del Mundial de Fútbol Playa 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
+   "medios": [
+    "Diario AS",
+    "Diario La Huella",
+    "El Gráfico"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Salvador será sede del Mundial de Fútbol Playa 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
