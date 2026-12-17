@@ -125,10 +125,25 @@
     "pruebas",
     "somete"
    ]
+  },
+  "aae4ec242a94f460": {
+   "t": "2026-12-17T10:30:12.215993+00:00",
+   "tk": [
+    "adios",
+    "cervical",
+    "dice",
+    "didac",
+    "hernia",
+    "operado",
+    "pierde",
+    "plana",
+    "resta",
+    "temporada"
+   ]
   }
  },
- "dia": "2026-12-16",
- "enviadas_hoy": 3,
+ "dia": "2026-12-17",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Ultima hora",
   "Duelo cara a cara",
@@ -291,5 +306,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 1
 }
