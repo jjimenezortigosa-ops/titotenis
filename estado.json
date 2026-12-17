@@ -140,17 +140,63 @@
     "resta",
     "temporada"
    ]
+  },
+  "86fc1028a251801f": {
+   "t": "2026-12-17T16:53:51.839834+00:00",
+   "tk": [
+    "barca",
+    "barcelona",
+    "hara",
+    "homenaje",
+    "honor",
+    "maragall",
+    "marc",
+    "marquez",
+    "presencia",
+    "previa",
+    "puigdemont",
+    "real"
+   ]
+  },
+  "c9b67a841b98d535": {
+   "t": "2026-12-17T16:53:51.839834+00:00",
+   "tk": [
+    "2026",
+    "apodo",
+    "colapinto",
+    "compartio",
+    "destacar",
+    "espectaculares",
+    "formula",
+    "franco",
+    "maestro",
+    "nuevo",
+    "parte",
+    "puso"
+   ]
+  },
+  "eed728bf11ecacca": {
+   "t": "2026-12-17T16:53:51.839834+00:00",
+   "tk": [
+    "barca",
+    "complicada",
+    "dudas",
+    "ecuacion",
+    "haaland",
+    "madrid",
+    "operacion"
+   ]
   }
  },
  "dia": "2026-12-17",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Ultima hora",
-  "Duelo cara a cara",
   "Portada de revista",
   "Cartel neon",
   "Marcador de TV",
-  "Ultima hora"
+  "Ultima hora",
+  "Duelo cara a cara",
+  "Cartel neon"
  ],
  "deportes_hoy": [
   "futbol",
@@ -304,7 +350,36 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Salvador será sede del Mundial de Fútbol Playa 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "05c28e6b97",
+   "t": "2026-12-17T16:53:51.839834+00:00",
+   "titular": "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
+   "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html",
+   "medios": [
+    "AS",
+    "Estadio Deportivo",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Marc Márquez hará el saque de honor en el Barça-Real Sociedad\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "b7c7fe6135",
+   "t": "2026-12-17T16:53:51.839834+00:00",
+   "titular": "La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"",
+   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZzZkUWNoYllocDdpRWRVVk1OT2swYmV2cVFzUUVWbmNtUGhHcjlrMXMxUnUzaW13N1phXzRJSC1rYWY5c0w4SlFOYnh5Vk1SY2ZPWEN2WmxGb0VNNW0zQkJmd2x0TWt4Z1U5Mm1hZkNGZi1va3NZcDczZWdMdWdsMWY2c1FOMWdfNy1XdjR0VlFlZUx6M180UjlVZU0xb1RRYjhQR0oxb2RNb1RHeVJLdEgxTVJfWlFGM05zUVNZa0JISWV6cnZSRWtrZG5TZ0JxdHNOVnI1b3ctV1dZcHFBSFJTenFGNkQxeXNWMlI1Mzl5bFZHallDbFBEOFVTckUzcDlwNEx5T0xvNk9mQS0tR2NDOHByRkl4SE84?oc=5",
+   "medios": [
+    "C5N",
+    "Diario Uno Santa Fe",
+    "El Intransigente",
+    "FM del Sol - 100.5"
+   ],
+   "estilo": "Cartel neon",
+   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
