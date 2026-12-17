@@ -1,52 +1,5 @@
 {
  "vistos": {
-  "a67607b1fdf2d9fb": {
-   "t": "2026-12-14T17:18:38.435199+00:00",
-   "tk": [
-    "2027",
-    "acogera",
-    "alcoraz",
-    "disputara",
-    "enero",
-    "espana",
-    "femenina",
-    "final",
-    "huesca",
-    "jugara",
-    "rozas",
-    "sede"
-   ]
-  },
-  "a77e54a66f085fc1": {
-   "t": "2026-12-14T17:18:38.435199+00:00",
-   "tk": [
-    "adriano",
-    "anos",
-    "batallas",
-    "elegido",
-    "federacion",
-    "futbol",
-    "galliani",
-    "italia",
-    "italiana",
-    "nuevo",
-    "presidente"
-   ]
-  },
-  "f4b0e31b0a185f7d": {
-   "t": "2026-12-14T17:18:38.435199+00:00",
-   "tk": [
-    "2026",
-    "croci",
-    "eloi",
-    "gomez",
-    "ideal",
-    "mbodji",
-    "mundial",
-    "once",
-    "sub17"
-   ]
-  },
   "59fe9c9418f55686": {
    "t": "2026-12-15T13:23:05.960148+00:00",
    "tk": [
@@ -185,6 +138,17 @@
     "haaland",
     "madrid",
     "operacion"
+   ]
+  },
+  "4a422094b21a832a": {
+   "t": "2026-12-17T20:58:57.840906+00:00",
+   "tk": [
+    "billete",
+    "compra",
+    "octavos",
+    "prorroga",
+    "remontando",
+    "sporting"
    ]
   }
  },
@@ -381,5 +345,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
