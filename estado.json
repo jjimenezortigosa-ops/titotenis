@@ -150,17 +150,48 @@
     "remontando",
     "sporting"
    ]
+  },
+  "cf2cf7156e2b5882": {
+   "t": "2026-12-18T11:39:42.655361+00:00",
+   "tk": [
+    "apunta",
+    "contra",
+    "espart",
+    "jugar",
+    "listos",
+    "pedri",
+    "real",
+    "sociedad",
+    "xavi"
+   ]
+  },
+  "5db49442ad48f2a6": {
+   "t": "2026-12-18T11:39:42.655361+00:00",
+   "tk": [
+    "agotado",
+    "busca",
+    "casi",
+    "decimo",
+    "encuentra",
+    "espana",
+    "granada",
+    "loteria",
+    "media",
+    "mundial",
+    "nadie",
+    "navidad"
+   ]
   }
  },
- "dia": "2026-12-17",
- "enviadas_hoy": 2,
+ "dia": "2026-12-18",
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Portada de revista",
   "Cartel neon",
   "Marcador de TV",
   "Ultima hora",
   "Duelo cara a cara",
-  "Cartel neon"
+  "Cartel neon",
+  "Ilustracion cartoon"
  ],
  "deportes_hoy": [
   "futbol",
@@ -343,7 +374,21 @@
    "estilo": "Cartel neon",
    "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "de04efa709",
+   "t": "2026-12-18T11:39:42.655361+00:00",
+   "titular": "Pedri y Xavi Espart, listos para jugar contra la Real Sociedad",
+   "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/pedri-xavi-espart-listos-jugar-real-sociedad.html",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "SPORT"
+   ],
+   "estilo": "Ilustracion cartoon",
+   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Pedri y Xavi Espart, listos para jugar contra la Real Sociedad\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
