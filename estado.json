@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "59fe9c9418f55686": {
-   "t": "2026-12-15T13:23:05.960148+00:00",
-   "tk": [
-    "albunol",
-    "campo",
-    "destina",
-    "destinara",
-    "diputacion",
-    "euros",
-    "futbol",
-    "granada",
-    "invertira",
-    "municipal",
-    "remodelacion",
-    "renovar"
-   ]
-  },
   "cf18d6942de45a1f": {
    "t": "2026-12-16T06:44:25.133293+00:00",
    "tk": [
@@ -181,17 +164,51 @@
     "nadie",
     "navidad"
    ]
+  },
+  "1162764c047f4dc6": {
+   "t": "2026-12-18T16:57:10.841264+00:00",
+   "tk": [
+    "elige",
+    "estados",
+    "informaciones",
+    "martinez",
+    "mauricio",
+    "nombrado",
+    "nuevo",
+    "pochettino",
+    "proximo",
+    "roberto",
+    "segun",
+    "seleccionador"
+   ]
+  },
+  "199e21df48822923": {
+   "t": "2026-12-18T16:57:10.841264+00:00",
+   "tk": [
+    "atletico",
+    "copa",
+    "enfrenta",
+    "europa",
+    "madrid",
+    "majadahonda",
+    "medira",
+    "octavos",
+    "premio",
+    "real",
+    "regalo",
+    "sonado"
+   ]
   }
  },
  "dia": "2026-12-18",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Cartel neon",
   "Marcador de TV",
   "Ultima hora",
   "Duelo cara a cara",
   "Cartel neon",
-  "Ilustracion cartoon"
+  "Ilustracion cartoon",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -388,7 +405,21 @@
    "estilo": "Ilustracion cartoon",
    "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Pedri y Xavi Espart, listos para jugar contra la Real Sociedad\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "881c943954",
+   "t": "2026-12-18T16:57:10.841264+00:00",
+   "titular": "Roberto Martínez será el nuevo seleccionador de Estados Unidos",
+   "enlace": "https://www.mundodeportivo.com/futbol/fichajes/20261218/1004264689/roberto-martinez-sera-nuevo-seleccionador-estados-unidos.html",
+   "medios": [
+    "Diario AS",
+    "Goal.com",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Roberto Martínez será el nuevo seleccionador de Estados Unidos\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
