@@ -239,17 +239,49 @@
     "piscina",
     "record"
    ]
+  },
+  "e5a97821e60f83e1": {
+   "t": "2026-12-19T15:50:06.804539+00:00",
+   "tk": [
+    "club",
+    "goles",
+    "jornada",
+    "laliga",
+    "partido",
+    "racing",
+    "real",
+    "resultado",
+    "resumen",
+    "santander",
+    "sevilla",
+    "sports"
+   ]
+  },
+  "13230d9e19f47076": {
+   "t": "2026-12-19T15:50:06.804539+00:00",
+   "tk": [
+    "espanol",
+    "femenino",
+    "guillermo",
+    "hecho",
+    "naranjo",
+    "nuevo",
+    "realidad",
+    "seleccionador",
+    "sueno",
+    "voleibol"
+   ]
   }
  },
  "dia": "2026-12-19",
- "enviadas_hoy": 2,
+ "enviadas_hoy": 3,
  "estilos_usados": [
-  "Duelo cara a cara",
   "Cartel neon",
   "Ilustracion cartoon",
   "Ultima hora",
   "Marcador de TV",
-  "Dato impactante"
+  "Dato impactante",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -491,7 +523,24 @@
    "estilo": "Dato impactante",
    "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: LaLiga pone en valor el histórico récord de Simeone\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "dbac59d128",
+   "t": "2026-12-19T15:50:06.804539+00:00",
+   "titular": "Sevilla 4-0 Racing Santander | Resumen LaLiga",
+   "enlace": "https://www.marca.com/futbol/primera-division/2026/12/19/sevilla-4-0-racing-santander-resumen-laliga-video.html",
+   "medios": [
+    "AS",
+    "Cadena SER",
+    "Diario AS",
+    "MARCA",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Sevilla 4-0 Racing Santander | Resumen LaLiga\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
