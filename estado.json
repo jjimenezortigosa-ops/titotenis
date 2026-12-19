@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "cf18d6942de45a1f": {
-   "t": "2026-12-16T06:44:25.133293+00:00",
-   "tk": [
-    "busca",
-    "champions",
-    "cuartos",
-    "cuentas",
-    "directo",
-    "femenina",
-    "final",
-    "league",
-    "madrid",
-    "meterse",
-    "pase",
-    "real"
-   ]
-  },
   "90fb64f423455076": {
    "t": "2026-12-16T17:38:05.507068+00:00",
    "tk": [
@@ -209,17 +192,64 @@
     "pierde",
     "puntos"
    ]
+  },
+  "36607f940810969b": {
+   "t": "2026-12-19T11:00:01.623730+00:00",
+   "tk": [
+    "acusa",
+    "ahora",
+    "blinda",
+    "cerrada",
+    "endrick",
+    "estaba",
+    "jose",
+    "madrid",
+    "milan",
+    "mourinho",
+    "puerta",
+    "real"
+   ]
+  },
+  "f53e5cbf8771d0da": {
+   "t": "2026-12-19T11:00:01.623730+00:00",
+   "tk": [
+    "competicion",
+    "entrega",
+    "entrenador",
+    "historico",
+    "laliga",
+    "pone",
+    "reconoce",
+    "reconocimiento",
+    "record",
+    "simeone",
+    "tebas",
+    "valor"
+   ]
+  },
+  "e318e23e33a9e300": {
+   "t": "2026-12-19T11:00:01.623730+00:00",
+   "tk": [
+    "1500",
+    "carlos",
+    "corta",
+    "espana",
+    "garach",
+    "libre",
+    "piscina",
+    "record"
+   ]
   }
  },
- "dia": "2026-12-18",
+ "dia": "2026-12-19",
  "enviadas_hoy": 2,
  "estilos_usados": [
-  "Marcador de TV",
-  "Ultima hora",
   "Duelo cara a cara",
   "Cartel neon",
   "Ilustracion cartoon",
-  "Ultima hora"
+  "Ultima hora",
+  "Marcador de TV",
+  "Dato impactante"
  ],
  "deportes_hoy": [
   "futbol",
@@ -430,7 +460,38 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Roberto Martínez será el nuevo seleccionador de Estados Unidos\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "7201b79a8b",
+   "t": "2026-12-19T11:00:01.623730+00:00",
+   "titular": "Mourinho: \"¿Endrick? Si la puerta estaba cerrada, ahora está más cerrada todavía\"",
+   "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264864/mourinho-puerta-cerrada-cerrada-todavia.html",
+   "medios": [
+    "AS",
+    "DAZN",
+    "EL PAÍS",
+    "El Español",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Mourinho: \"¿Endrick? Si la puerta estaba cerrada, ahora está más cerrada todavía\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "6523d106c4",
+   "t": "2026-12-19T11:00:01.623730+00:00",
+   "titular": "LaLiga pone en valor el histórico récord de Simeone",
+   "enlace": "https://www.marca.com/futbol/atletico/2026/12/19/laliga-pone-valor-historico-record-simeone.html",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "Momento Deportivo RD",
+    "Servimedia"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: LaLiga pone en valor el histórico récord de Simeone\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
