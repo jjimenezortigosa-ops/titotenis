@@ -242,10 +242,21 @@
     "proclama",
     "torneo"
    ]
+  },
+  "98c8ed0f05349c27": {
+   "t": "2026-12-20T06:53:16.253727+00:00",
+   "tk": [
+    "2026",
+    "despide",
+    "historia",
+    "mestalla",
+    "peor",
+    "valencia"
+   ]
   }
  },
- "dia": "2026-12-19",
- "enviadas_hoy": 3,
+ "dia": "2026-12-20",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Cartel neon",
   "Ilustracion cartoon",
@@ -513,5 +524,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
