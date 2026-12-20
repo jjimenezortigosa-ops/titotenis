@@ -1,51 +1,5 @@
 {
  "vistos": {
-  "86fc1028a251801f": {
-   "t": "2026-12-17T16:53:51.839834+00:00",
-   "tk": [
-    "barca",
-    "barcelona",
-    "hara",
-    "homenaje",
-    "honor",
-    "maragall",
-    "marc",
-    "marquez",
-    "presencia",
-    "previa",
-    "puigdemont",
-    "real"
-   ]
-  },
-  "c9b67a841b98d535": {
-   "t": "2026-12-17T16:53:51.839834+00:00",
-   "tk": [
-    "2026",
-    "apodo",
-    "colapinto",
-    "compartio",
-    "destacar",
-    "espectaculares",
-    "formula",
-    "franco",
-    "maestro",
-    "nuevo",
-    "parte",
-    "puso"
-   ]
-  },
-  "eed728bf11ecacca": {
-   "t": "2026-12-17T16:53:51.839834+00:00",
-   "tk": [
-    "barca",
-    "complicada",
-    "dudas",
-    "ecuacion",
-    "haaland",
-    "madrid",
-    "operacion"
-   ]
-  },
   "4a422094b21a832a": {
    "t": "2026-12-17T20:58:57.840906+00:00",
    "tk": [
@@ -254,6 +208,17 @@
     "internacionales",
     "messi",
     "noche"
+   ]
+  },
+  "765da304c9fa8e12": {
+   "t": "2026-12-20T17:43:41.670740+00:00",
+   "tk": [
+    "atletico",
+    "barcelona",
+    "contra",
+    "cuti",
+    "estado",
+    "hubiera"
    ]
   }
  },
@@ -526,5 +491,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
