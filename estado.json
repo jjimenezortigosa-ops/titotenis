@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "aae4ec242a94f460": {
-   "t": "2026-12-17T10:30:12.215993+00:00",
-   "tk": [
-    "adios",
-    "cervical",
-    "dice",
-    "didac",
-    "hernia",
-    "operado",
-    "pierde",
-    "plana",
-    "resta",
-    "temporada"
-   ]
-  },
   "86fc1028a251801f": {
    "t": "2026-12-17T16:53:51.839834+00:00",
    "tk": [
@@ -252,6 +237,23 @@
     "mestalla",
     "peor",
     "valencia"
+   ]
+  },
+  "fc0b0723670599ff": {
+   "t": "2026-12-20T13:03:34.620298+00:00",
+   "tk": [
+    "boca",
+    "bombonera",
+    "carlos",
+    "despide",
+    "domingo",
+    "figuras",
+    "futbol",
+    "glorias",
+    "historica",
+    "internacionales",
+    "messi",
+    "noche"
    ]
   }
  },
@@ -524,5 +526,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
