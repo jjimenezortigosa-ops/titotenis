@@ -220,6 +220,20 @@
     "estado",
     "hubiera"
    ]
+  },
+  "47f76af4c6e18587": {
+   "t": "2026-12-20T20:48:33.745572+00:00",
+   "tk": [
+    "arbitro",
+    "clarisima",
+    "dela",
+    "diga",
+    "duele",
+    "mano",
+    "penalti",
+    "quot",
+    "venga"
+   ]
   }
  },
  "dia": "2026-12-20",
@@ -491,5 +505,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 4
 }
