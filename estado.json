@@ -1,47 +1,5 @@
 {
  "vistos": {
-  "4a422094b21a832a": {
-   "t": "2026-12-17T20:58:57.840906+00:00",
-   "tk": [
-    "billete",
-    "compra",
-    "octavos",
-    "prorroga",
-    "remontando",
-    "sporting"
-   ]
-  },
-  "cf2cf7156e2b5882": {
-   "t": "2026-12-18T11:39:42.655361+00:00",
-   "tk": [
-    "apunta",
-    "contra",
-    "espart",
-    "jugar",
-    "listos",
-    "pedri",
-    "real",
-    "sociedad",
-    "xavi"
-   ]
-  },
-  "5db49442ad48f2a6": {
-   "t": "2026-12-18T11:39:42.655361+00:00",
-   "tk": [
-    "agotado",
-    "busca",
-    "casi",
-    "decimo",
-    "encuentra",
-    "espana",
-    "granada",
-    "loteria",
-    "media",
-    "mundial",
-    "nadie",
-    "navidad"
-   ]
-  },
   "1162764c047f4dc6": {
    "t": "2026-12-18T16:57:10.841264+00:00",
    "tk": [
@@ -234,17 +192,49 @@
     "quot",
     "venga"
    ]
+  },
+  "f5f30324381dc3d1": {
+   "t": "2026-12-21T13:21:39.238485+00:00",
+   "tk": [
+    "alvarez",
+    "apelacion",
+    "atletico",
+    "barca",
+    "barcelona",
+    "caso",
+    "comite",
+    "habia",
+    "infraccion",
+    "julian",
+    "multa",
+    "negociar"
+   ]
+  },
+  "ee6307bfdcfa309f": {
+   "t": "2026-12-21T13:21:39.238485+00:00",
+   "tk": [
+    "contra",
+    "durante",
+    "euros",
+    "lamine",
+    "luce",
+    "partido",
+    "real",
+    "rolex",
+    "sociedad",
+    "yamal"
+   ]
   }
  },
- "dia": "2026-12-20",
- "enviadas_hoy": 0,
+ "dia": "2026-12-21",
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Cartel neon",
   "Ilustracion cartoon",
   "Ultima hora",
   "Marcador de TV",
   "Dato impactante",
-  "Portada de revista"
+  "Portada de revista",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -503,7 +493,22 @@
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Sevilla 4-0 Racing Santander | Resumen LaLiga\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "b4e198473d",
+   "t": "2026-12-21T13:21:39.238485+00:00",
+   "titular": "Apelación retira la multa al Barça por Julián Alvarez",
+   "enlace": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n/",
+   "medios": [
+    "20 Minutos",
+    "AS",
+    "Cadena SER",
+    "Món Esport"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Apelación retira la multa al Barça por Julián Alvarez\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 4
+ "info_hoy": 1
 }
