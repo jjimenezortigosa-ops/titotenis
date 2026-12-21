@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "1162764c047f4dc6": {
-   "t": "2026-12-18T16:57:10.841264+00:00",
-   "tk": [
-    "elige",
-    "estados",
-    "informaciones",
-    "martinez",
-    "mauricio",
-    "nombrado",
-    "nuevo",
-    "pochettino",
-    "proximo",
-    "roberto",
-    "segun",
-    "seleccionador"
-   ]
-  },
-  "199e21df48822923": {
-   "t": "2026-12-18T16:57:10.841264+00:00",
-   "tk": [
-    "atletico",
-    "copa",
-    "enfrenta",
-    "europa",
-    "madrid",
-    "majadahonda",
-    "medira",
-    "octavos",
-    "premio",
-    "real",
-    "regalo",
-    "sonado"
-   ]
-  },
-  "56f9d0444366fbaa": {
-   "t": "2026-12-18T21:03:08.588578+00:00",
-   "tk": [
-    "algeciras",
-    "atletico",
-    "madrileno",
-    "nuevos",
-    "pierde",
-    "puntos"
-   ]
-  },
   "36607f940810969b": {
    "t": "2026-12-19T11:00:01.623730+00:00",
    "tk": [
@@ -224,17 +179,63 @@
     "sociedad",
     "yamal"
    ]
+  },
+  "67b7e6e0a5c1c80b": {
+   "t": "2026-12-21T21:46:33.470710+00:00",
+   "tk": [
+    "cima",
+    "fangio",
+    "formula",
+    "historico",
+    "lidera",
+    "puesto",
+    "puso",
+    "quedo",
+    "ranking",
+    "supero",
+    "verstappen"
+   ]
+  },
+  "ce2f4d2d178e9a8a": {
+   "t": "2026-12-21T21:46:33.470710+00:00",
+   "tk": [
+    "antonelli",
+    "campeon",
+    "casco",
+    "conquistar",
+    "consagrarse",
+    "convertirse",
+    "despues",
+    "dias",
+    "durante",
+    "entrega",
+    "especial",
+    "formula"
+   ]
+  },
+  "d739007f1c83d1eb": {
+   "t": "2026-12-21T21:46:33.470710+00:00",
+   "tk": [
+    "enfrentarse",
+    "exhibicion",
+    "nadal",
+    "pistas",
+    "rafa",
+    "regresa",
+    "shelton",
+    "vegas"
+   ]
   }
  },
  "dia": "2026-12-21",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 3,
  "estilos_usados": [
-  "Ilustracion cartoon",
-  "Ultima hora",
   "Marcador de TV",
   "Dato impactante",
   "Portada de revista",
-  "Ultima hora"
+  "Ultima hora",
+  "Ilustracion cartoon",
+  "Marcador de TV"
  ],
  "deportes_hoy": [
   "futbol",
@@ -508,7 +509,36 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Apelación retira la multa al Barça por Julián Alvarez\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "a6377f482d",
+   "t": "2026-12-21T21:46:33.470710+00:00",
+   "titular": "Un ranking puso a Verstappen en la cima de la Fórmula 1: en qué puesto quedó Fangio",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNy1DbG5rWWhaQTJ5eUFYV0s0M1U3c1Z3SUJ3VkZCRWtOTXlybW4tSUoyeFBjSGRuRHI3Smk5eTFFbUFRdklMZ0czcE02eE5DUElvb3BuT1ljU096SDVtUzJCcWpMT2VPenNlQ29oZGtvaHpuWTF6N3ZWaFdZa3ZCMm03UnNuTXRMWUNhbENsaFl1VXY3ay02UTdXNEstLU1jcGRBdzlKMzBCcFFyUGE4dVVzLWJFdTQ?oc=5",
+   "medios": [
+    "Agenda Salta",
+    "Del Sur Diario",
+    "El Zonda"
+   ],
+   "estilo": "Ilustracion cartoon",
+   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Un ranking puso a Verstappen en la cima de la Fórmula 1: en qué puesto quedó Fangio\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "41c72ce18d",
+   "t": "2026-12-21T21:46:33.470710+00:00",
+   "titular": "Kimi Antonelli fue recibido por el papa León en el Vaticano, dos días después de convertirse en el campeón mundial más joven de la Fórmula 1",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNm5HWFdxdDF2TTlSQjJ0YlQ0bmlDOXRidTVrNV9VdnVSR2dyMlExNDg5aURfOEFOQnpqMTVOR2NBdTZWUEhzUFlrTzZUdXI5cTlORFBRYnk4bzFia2o2WnN3NFF4SE5TU0N0RmhDM0tKM3Vxb19xb2d6RC11WUFkX3p4TkhxTTVrVlZ6OFpqd0lLOWdxbGc1ZUMtY3RwMHNhbElTVllNeUI3SUNkX0lZTF9hdlBuQ24tdklCeXNocEtJWGFnb0VuaXNHdGZ0QQ?oc=5",
+   "medios": [
+    "ContraRéplica",
+    "Informat.ro",
+    "Noticias - Énfasis",
+    "Radio Mitre"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Kimi Antonelli fue recibido por el papa León en el Vaticano, dos días después de convertirse en el campeón mundial más joven de la Fórmula 1\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
