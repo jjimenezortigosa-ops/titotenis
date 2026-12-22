@@ -1,84 +1,5 @@
 {
  "vistos": {
-  "36607f940810969b": {
-   "t": "2026-12-19T11:00:01.623730+00:00",
-   "tk": [
-    "acusa",
-    "ahora",
-    "blinda",
-    "cerrada",
-    "endrick",
-    "estaba",
-    "jose",
-    "madrid",
-    "milan",
-    "mourinho",
-    "puerta",
-    "real"
-   ]
-  },
-  "f53e5cbf8771d0da": {
-   "t": "2026-12-19T11:00:01.623730+00:00",
-   "tk": [
-    "competicion",
-    "entrega",
-    "entrenador",
-    "historico",
-    "laliga",
-    "pone",
-    "reconoce",
-    "reconocimiento",
-    "record",
-    "simeone",
-    "tebas",
-    "valor"
-   ]
-  },
-  "e318e23e33a9e300": {
-   "t": "2026-12-19T11:00:01.623730+00:00",
-   "tk": [
-    "1500",
-    "carlos",
-    "corta",
-    "espana",
-    "garach",
-    "libre",
-    "piscina",
-    "record"
-   ]
-  },
-  "e5a97821e60f83e1": {
-   "t": "2026-12-19T15:50:06.804539+00:00",
-   "tk": [
-    "club",
-    "goles",
-    "jornada",
-    "laliga",
-    "partido",
-    "racing",
-    "real",
-    "resultado",
-    "resumen",
-    "santander",
-    "sevilla",
-    "sports"
-   ]
-  },
-  "13230d9e19f47076": {
-   "t": "2026-12-19T15:50:06.804539+00:00",
-   "tk": [
-    "espanol",
-    "femenino",
-    "guillermo",
-    "hecho",
-    "naranjo",
-    "nuevo",
-    "realidad",
-    "seleccionador",
-    "sueno",
-    "voleibol"
-   ]
-  },
   "b6f1c3c1161c27d9": {
    "t": "2026-12-19T19:26:22.400202+00:00",
    "tk": [
@@ -239,17 +160,62 @@
     "otro",
     "roberto"
    ]
+  },
+  "5c71edf310c478c0": {
+   "t": "2026-12-22T17:29:23.394945+00:00",
+   "tk": [
+    "acabo",
+    "anos",
+    "celebra",
+    "celebrar",
+    "condena",
+    "confirmacion",
+    "contra",
+    "cuatro",
+    "decirlo",
+    "despues",
+    "hermoso",
+    "jenni"
+   ]
+  },
+  "81ac9bca4f38eb0b": {
+   "t": "2026-12-22T17:29:23.394945+00:00",
+   "tk": [
+    "emotivo",
+    "fibra",
+    "jugadores",
+    "llegar",
+    "madrid",
+    "navideno",
+    "punto",
+    "queria",
+    "quot",
+    "real",
+    "toca",
+    "video"
+   ]
+  },
+  "fb3e5fe92931310d": {
+   "t": "2026-12-22T17:29:23.394945+00:00",
+   "tk": [
+    "gana",
+    "ingresa",
+    "justo",
+    "madrid",
+    "nadie",
+    "real"
+   ]
   }
  },
  "dia": "2026-12-22",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Marcador de TV",
-  "Dato impactante",
   "Portada de revista",
   "Ultima hora",
   "Ilustracion cartoon",
-  "Marcador de TV"
+  "Marcador de TV",
+  "Cartel neon",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -257,36 +223,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "a4b6ff81b5",
-   "t": "2026-12-08T18:57:49.745590+00:00",
-   "titular": "La Fórmula 1 elige Milán para la presentación conjunta de la temporada 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjhiYjFyMXl5QldJd2dpSTdlNll6QVAzTVlHTTVCa2xBRVJZMTQ4emJVTVN5QzJxdDNqbjF3S0c3VndNaFNfdlVEM2dDbGVjd0U0cnZ4TEJFQklIT1JYNm52a0xGMC1FNDBUekVCZVlENUxFeHFyRGtBLW9OQmJDU2VKV1B6MDl2Smc1aGsyVW1IbEdzN1B0bUF3S0FHUEs0RXRUbWhaOUcyWEltWE9aZEhOV1JUYTRpVk9ubUhXcEdpdw?oc=5",
-   "medios": [
-    "617 News",
-    "Ambito",
-    "AutoHebdoSport"
-   ],
-   "estilo": "Marcador de TV",
-   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 elige Milán para la presentación conjunta de la temporada 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "26f3521aa0",
-   "t": "2026-12-09T17:53:24.894641+00:00",
-   "titular": "El Athletic responde al Real Madrid por sus quejas arbitrales",
-   "enlace": "https://as.com/futbol/el-athletic-responde-al-real-madrid-por-sus-quejas-arbitrales-f202612-n/",
-   "medios": [
-    "AS",
-    "Diario de Navarra",
-    "El Debate",
-    "Estadio Deportivo",
-    "Marca"
-   ],
-   "estilo": "Ilustracion cartoon",
-   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Athletic responde al Real Madrid por sus quejas arbitrales\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "96e395f24e",
    "t": "2026-12-11T15:44:30.987295+00:00",
@@ -552,7 +488,40 @@
    "estilo": "Marcador de TV",
    "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Kimi Antonelli fue recibido por el papa León en el Vaticano, dos días después de convertirse en el campeón mundial más joven de la Fórmula 1\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "39988dc6a7",
+   "t": "2026-12-22T17:29:23.394945+00:00",
+   "titular": "Jenni Hermoso: «Después de más de tres años, por fin puedo decirlo: se acabó»",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbXJxOTJYODQ1bFdjcFlPczJES0VjSVBzXzZtVTdOUzI4QXB1TXdDQkNtbFBtcE5mR1h1aGI4cTROS3FyQkdHQ2lmbkhhOTZ5eWFzS2M0NTFTX0ZIZ1I2MjBUZnBwSWZHZHpaQkFFVDBkUE43RjhGZFFMaklWQzg0S251czVlQ0FhSnk4Q2l3LXNsTDFPT2hBbndTc1QzeGhTUVJxVGVqSlNmdEpscU9fQ1VQYmp2Um1xeldQZmRJT21DUUZMdVNvRFJEdUJGTGdHblE?oc=5",
+   "medios": [
+    "ABC",
+    "EL PAÍS",
+    "El Español",
+    "El Periódico",
+    "Elplural.com",
+    "Estadio Deportivo",
+    "La Razón",
+    "Marca"
+   ],
+   "estilo": "Cartel neon",
+   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Jenni Hermoso: «Después de más de tres años, por fin puedo decirlo: se acabó»\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "b253c460ce",
+   "t": "2026-12-22T17:29:23.394945+00:00",
+   "titular": "El vídeo más navideño y emotivo de los jugadores del Real Madrid",
+   "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261222/1004266063/video-navideno-emotivo-jugadores-real-madrid.html",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El vídeo más navideño y emotivo de los jugadores del Real Madrid\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
