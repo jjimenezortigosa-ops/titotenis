@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "b6f1c3c1161c27d9": {
-   "t": "2026-12-19T19:26:22.400202+00:00",
-   "tk": [
-    "abre",
-    "apertura",
-    "campeon",
-    "futsal",
-    "hace",
-    "historia",
-    "nacional",
-    "palma",
-    "palmares",
-    "proclama",
-    "torneo"
-   ]
-  },
   "98c8ed0f05349c27": {
    "t": "2026-12-20T06:53:16.253727+00:00",
    "tk": [
@@ -205,17 +189,63 @@
     "nadie",
     "real"
    ]
+  },
+  "955a2f8df6cf123c": {
+   "t": "2026-12-22T22:24:16.184105+00:00",
+   "tk": [
+    "2027",
+    "alpine",
+    "anuncia",
+    "colapinto",
+    "colores",
+    "confirmo",
+    "cuando",
+    "diseno",
+    "formula",
+    "franco",
+    "gucci",
+    "identidad"
+   ]
+  },
+  "d5e3820d6237897a": {
+   "t": "2026-12-22T22:24:16.184105+00:00",
+   "tk": [
+    "beso",
+    "caso",
+    "condena",
+    "confirma",
+    "consentido",
+    "consentimiento",
+    "espana",
+    "hermoso",
+    "jennifer",
+    "mundial",
+    "rubiales",
+    "supremo"
+   ]
+  },
+  "105b3af4965e8f8d": {
+   "t": "2026-12-22T22:24:16.184105+00:00",
+   "tk": [
+    "ataca",
+    "bajo",
+    "barca",
+    "hacienda",
+    "nuevo",
+    "operaciones",
+    "sospecha"
+   ]
   }
  },
  "dia": "2026-12-22",
- "enviadas_hoy": 2,
+ "enviadas_hoy": 4,
  "estilos_usados": [
-  "Portada de revista",
-  "Ultima hora",
   "Ilustracion cartoon",
   "Marcador de TV",
   "Cartel neon",
-  "Ultima hora"
+  "Ultima hora",
+  "Duelo cara a cara",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -223,36 +253,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "96e395f24e",
-   "t": "2026-12-11T15:44:30.987295+00:00",
-   "titular": "Pedro Marques, nuevo director deportivo del RCD Mallorca",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGktUjR4aC1wNDlDQV9NM0s1ZGcxZ2xmakhHTlp6ZHdoaHFPeFlfclNSVVVvSndpY0tkakV6NkQ4NGR3X054ZTZWUDdOcHJ2d2ZsSHN4OGNzcVY3UDhaSjh1MXN6YV9ncVE3b3pTbm41bnhsWXJHOHNsR0o0dGxIS1ZuVFNQOUI0VEEwY2tPVG9JMEtVMWc?oc=5",
-   "medios": [
-    "AS",
-    "Diario AS",
-    "Diario de Mallorca",
-    "RCD Mallorca",
-    "Ultima Hora"
-   ],
-   "estilo": "Portada de revista",
-   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Pedro Marques, nuevo director deportivo del RCD Mallorca\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "6666f4acde",
-   "t": "2026-12-11T15:44:30.987295+00:00",
-   "titular": "Sorpresa de última hora: Imga regresa a Qatar para la final",
-   "enlace": "https://as.com/futbol/seleccion/sorpresa-de-ultima-hora-imga-regresa-a-qatar-para-la-final-f202612-n/",
-   "medios": [
-    "AS",
-    "BeritaJejaring.co.id",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Dato impactante",
-   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Sorpresa de última hora: Imga regresa a Qatar para la final\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "1defd4b6de",
    "t": "2026-12-13T10:20:38.247809+00:00",
@@ -521,7 +521,36 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El vídeo más navideño y emotivo de los jugadores del Real Madrid\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "d34d653fc7",
+   "t": "2026-12-22T22:24:16.184105+00:00",
+   "titular": "Alpine confirmó que presentará su nuevo diseño de la Fórmula 1 para el 2027 con identidad Gucci",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2g1dzc0aFJ4ell1cTNqWGk1dGd1SVRTR3Zsc2Q2SXRCVXhlMHB0VHB3dGMtUnZmUmhfS2VrdDlEejhYR045cTd2ejJCSWh2d2hmc3BaLVBIQXl3a2Z0QVh6TThyWWZHeGNvYnVUQnRsUzlKVVJOLW8yZlhzWElPR2c3QU9PRlQtb0hJTF94U2s1LUQweEpSX2NPSTRiaHVpajFtMzQ0c21uRHVlUHhyYVdqRF9wQmIwa1l2RjZOaW5ndXMzRkNSbVNWR215SU0?oc=5",
+   "medios": [
+    "Agencia Noticias Argentinas",
+    "Diario Neuquino",
+    "La 100",
+    "Mercado Negro"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Alpine confirmó que presentará su nuevo diseño de la Fórmula 1 para el 2027 con identidad Gucci\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "cf9dded60f",
+   "t": "2026-12-22T22:24:16.184105+00:00",
+   "titular": "Supremo de España confirma condena a Rubiales por beso no consentido a Hermoso en el Mundial",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0I4MzJydE1yOGNQdDBUZTlEV01VczcybktpSnVLekVLUTVxSU03TGNzNTBOZFpRei1hcTZLQ2lpX2ExTzBwTUhycmt5Y3JSaGhzWEFFY1V3THBObld3QkJSN005R1A1Q2FVcDlNa2lWQmtlREdsTkJ2UVYtMWsweXZzd2ZPUENnMURBaXFybms5Zw?oc=5",
+   "medios": [
+    "Debate",
+    "Houston Chronicle",
+    "Seattle Post-Intelligencer"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Supremo de España confirma condena a Rubiales por beso no consentido a Hermoso en el Mundial\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
