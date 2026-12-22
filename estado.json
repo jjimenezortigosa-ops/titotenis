@@ -225,10 +225,24 @@
     "shelton",
     "vegas"
    ]
+  },
+  "8f7acd71bee21980": {
+   "t": "2026-12-22T09:57:52.491099+00:00",
+   "tk": [
+    "alternativa",
+    "delantero",
+    "endrick",
+    "fichaje",
+    "fija",
+    "laliga",
+    "milan",
+    "otro",
+    "roberto"
+   ]
   }
  },
- "dia": "2026-12-21",
- "enviadas_hoy": 3,
+ "dia": "2026-12-22",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Marcador de TV",
   "Dato impactante",
@@ -540,5 +554,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 1
 }
