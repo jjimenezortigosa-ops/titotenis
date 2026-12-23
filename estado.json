@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "98c8ed0f05349c27": {
-   "t": "2026-12-20T06:53:16.253727+00:00",
-   "tk": [
-    "2026",
-    "despide",
-    "historia",
-    "mestalla",
-    "peor",
-    "valencia"
-   ]
-  },
   "fc0b0723670599ff": {
    "t": "2026-12-20T13:03:34.620298+00:00",
    "tk": [
@@ -235,10 +224,24 @@
     "operaciones",
     "sospecha"
    ]
+  },
+  "924fbf99caefec0d": {
+   "t": "2026-12-23T09:13:46.740829+00:00",
+   "tk": [
+    "2026",
+    "asistencia",
+    "audiencia",
+    "barcelona",
+    "bate",
+    "gobal",
+    "madring",
+    "mejores",
+    "records"
+   ]
   }
  },
- "dia": "2026-12-22",
- "enviadas_hoy": 4,
+ "dia": "2026-12-23",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Ilustracion cartoon",
   "Marcador de TV",
@@ -552,5 +555,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
