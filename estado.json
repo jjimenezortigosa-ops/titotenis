@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "fc0b0723670599ff": {
-   "t": "2026-12-20T13:03:34.620298+00:00",
-   "tk": [
-    "boca",
-    "bombonera",
-    "carlos",
-    "despide",
-    "domingo",
-    "figuras",
-    "futbol",
-    "glorias",
-    "historica",
-    "internacionales",
-    "messi",
-    "noche"
-   ]
-  },
   "765da304c9fa8e12": {
    "t": "2026-12-20T17:43:41.670740+00:00",
    "tk": [
@@ -237,6 +220,15 @@
     "madring",
     "mejores",
     "records"
+   ]
+  },
+  "9e44b8b1583e954f": {
+   "t": "2026-12-23T16:43:54.750724+00:00",
+   "tk": [
+    "invierno",
+    "mercado",
+    "necesidades",
+    "sevilla"
    ]
   }
  },
@@ -555,5 +547,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
