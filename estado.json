@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "765da304c9fa8e12": {
-   "t": "2026-12-20T17:43:41.670740+00:00",
-   "tk": [
-    "atletico",
-    "barcelona",
-    "contra",
-    "cuti",
-    "estado",
-    "hubiera"
-   ]
-  },
-  "47f76af4c6e18587": {
-   "t": "2026-12-20T20:48:33.745572+00:00",
-   "tk": [
-    "arbitro",
-    "clarisima",
-    "dela",
-    "diga",
-    "duele",
-    "mano",
-    "penalti",
-    "quot",
-    "venga"
-   ]
-  },
   "f5f30324381dc3d1": {
    "t": "2026-12-21T13:21:39.238485+00:00",
    "tk": [
@@ -229,6 +204,23 @@
     "mercado",
     "necesidades",
     "sevilla"
+   ]
+  },
+  "182f906cb86e323f": {
+   "t": "2026-12-23T21:38:47.134771+00:00",
+   "tk": [
+    "amigo",
+    "campeon",
+    "colapinto",
+    "divertido",
+    "error",
+    "formula",
+    "franco",
+    "insolito",
+    "invisible",
+    "navideno",
+    "reaccion",
+    "regalo"
    ]
   }
  },
@@ -547,5 +539,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
