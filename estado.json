@@ -1,37 +1,5 @@
 {
  "vistos": {
-  "f5f30324381dc3d1": {
-   "t": "2026-12-21T13:21:39.238485+00:00",
-   "tk": [
-    "alvarez",
-    "apelacion",
-    "atletico",
-    "barca",
-    "barcelona",
-    "caso",
-    "comite",
-    "habia",
-    "infraccion",
-    "julian",
-    "multa",
-    "negociar"
-   ]
-  },
-  "ee6307bfdcfa309f": {
-   "t": "2026-12-21T13:21:39.238485+00:00",
-   "tk": [
-    "contra",
-    "durante",
-    "euros",
-    "lamine",
-    "luce",
-    "partido",
-    "real",
-    "rolex",
-    "sociedad",
-    "yamal"
-   ]
-  },
   "67b7e6e0a5c1c80b": {
    "t": "2026-12-21T21:46:33.470710+00:00",
    "tk": [
@@ -249,17 +217,47 @@
     "tres",
     "valencia"
    ]
+  },
+  "d555151b469823f6": {
+   "t": "2026-12-24T15:56:38.609538+00:00",
+   "tk": [
+    "blahic",
+    "cese",
+    "despues",
+    "eric",
+    "femenino",
+    "fichar",
+    "frente",
+    "hace",
+    "jorge",
+    "marruecos",
+    "meses",
+    "oficial"
+   ]
+  },
+  "987ecd4349d425ad": {
+   "t": "2026-12-24T15:56:38.609538+00:00",
+   "tk": [
+    "2027",
+    "champions",
+    "clasico",
+    "descenso",
+    "final",
+    "historico",
+    "rozando",
+    "superordenador"
+   ]
   }
  },
  "dia": "2026-12-24",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Marcador de TV",
   "Cartel neon",
   "Ultima hora",
   "Duelo cara a cara",
   "Portada de revista",
-  "Dato impactante"
+  "Dato impactante",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -267,21 +265,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "c5f6912472",
-   "t": "2026-12-14T17:18:38.435199+00:00",
-   "titular": "Huesca será la sede de la final de la Supercopa de España femenina",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFB1M0lyZWZjNnlmaWtRcXdab0VVeTBGRS1rNFphRGZOdU01d2MzX3o1c3l2QjZJMXBPLVhnTG5xX1VZWHg5NW5qTG5VNXI5SDRZcHBWWmQ3S2VUbGdZM3ltbkEydkxiVGlvZlQzb0plbmswb3FhSDcwbkQ4ekJleTJhYjVBZ1ZNemVibkwwUWphX2g2UUHSAZYBQVVfeXFMUGRzNk5aMDl0b1p3Mzc0V0owQ0ZuakwyalVFSi1kSFhZcFlFdmNuTmRxbkpPOUN4WUZmU2ViZUhkS3BJN3hROGFZalhaSXFxVEdaWTYxM3pwaEl0dHI3YkZVcFRNRzh4NXkzMjFGaE5sTm1nTFpmVm12NTg3SGx2eVBkandJTmNvX05BeDdQTUZGZjdwd2Rn?oc=5",
-   "medios": [
-    "COPE",
-    "Cadena SER",
-    "El Periódico",
-    "Europa Press"
-   ],
-   "estilo": "Duelo cara a cara",
-   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Huesca será la sede de la final de la Supercopa de España femenina\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "ef949c9a6d",
    "t": "2026-12-14T17:18:38.435199+00:00",
@@ -565,7 +548,21 @@
    "estilo": "Dato impactante",
    "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: \"Olise fichará por el Real Madrid\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "6c09f2ee49",
+   "t": "2026-12-24T15:56:38.609538+00:00",
+   "titular": "Marruecos hace oficial el cese de Jorge Vilda dos meses después de fichar a Éric Blahic",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMi1wVDRtVFloUnNOOTFKUGdVbEkzeDVLdm42LVpURjFLTXdyNlYwQ1A2aEJVUElwc2tVZHNnMi1ObElqYmpiQ3ZjcEJ6Z2tHTFdILUllQTZ4QkdoLXVsV2F1REpkOWZHUDBld1p2WV8wa2FialJfOENXYjFLcm9Pd3N1UVZVYmtkZmRsV1BfMlVKT2Vwc1FfYUxCNVFqaVlYMDNUWNIBqgFBVV95cUxNbXZ2UzdhWlVoeG5xM1JLaVY1S0RnY0lfT0d4MEI2Y2s0UmtHd3QwM01qWFlpaUJhRkpNMTRXU1BsejZFemd0SUJqbmdmRThMb2FqamliazBzV3FRanJ4T0VCMXAtSkc3RG1hZEhtLVVydHc1S0Yyd3JsYTVyUFRzdUV2bTJIUlBGcnBQekhfdnFId1ZVc05QYU5aeGhRekE1OUNUQjRjbTlRUQ?oc=5",
+   "medios": [
+    "ABC",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Marruecos hace oficial el cese de Jorge Vilda dos meses después de fichar a Éric Blahic\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
