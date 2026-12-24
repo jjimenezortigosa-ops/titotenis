@@ -247,17 +247,65 @@
     "rozando",
     "superordenador"
    ]
+  },
+  "def56c2c00664e47": {
+   "t": "2026-12-24T21:13:53.127539+00:00",
+   "tk": [
+    "2027",
+    "argentino",
+    "aumento",
+    "cancha",
+    "costara",
+    "cuanto",
+    "entradas",
+    "futbol",
+    "llega",
+    "oficializo",
+    "precio",
+    "precios"
+   ]
+  },
+  "1753b142f9678f4c": {
+   "t": "2026-12-24T21:13:53.127539+00:00",
+   "tk": [
+    "2026",
+    "belga",
+    "belgica",
+    "durante",
+    "estados",
+    "felicita",
+    "manda",
+    "mundial",
+    "navidad",
+    "polemica",
+    "pulla",
+    "saludo"
+   ]
+  },
+  "d1b4254c615ccb52": {
+   "t": "2026-12-24T21:13:53.127539+00:00",
+   "tk": [
+    "cohesionada",
+    "deporte",
+    "divisiones",
+    "ejemplo",
+    "espana",
+    "felipe",
+    "mundial",
+    "pone",
+    "superar"
+   ]
   }
  },
  "dia": "2026-12-24",
- "enviadas_hoy": 2,
+ "enviadas_hoy": 4,
  "estilos_usados": [
-  "Cartel neon",
-  "Ultima hora",
   "Duelo cara a cara",
   "Portada de revista",
   "Dato impactante",
-  "Ultima hora"
+  "Ultima hora",
+  "Ilustracion cartoon",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -265,36 +313,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "ef949c9a6d",
-   "t": "2026-12-14T17:18:38.435199+00:00",
-   "titular": "Adriano Galliani, elegido nuevo presidente de la Federación Italiana de Fútbol",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUWMyc3NIR3JCcXJCa05DLVo4cnlDRkxCOVo5ZGI3WXY1U3VzVXVsV1ZZM2NXMTRIVEhpTmpzV2dxYVUxT2Q5X3dWak1QeFNyaFFvazF5djkxUk45RFdBaGxsRG9aQVBhaTktS09WMTdjdTBvT01lTF9IaUF1am5yNUx4V0QzMFAtb2I0RzdGX1d3M2xKYXpmb20xWGlqdEp1TlFrTHFlRVFVQzBuVkd1cmxlc0dFdG5OQXB3WDhfeUJlZkMtLTFMeE4wU19FSmw3OWQ2MmZ6UktiQklxY2c?oc=5",
-   "medios": [
-    "Europa Press",
-    "Houston Chronicle",
-    "Marca",
-    "Mundo Deportivo",
-    "Seattle Post-Intelligencer"
-   ],
-   "estilo": "Portada de revista",
-   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Adriano Galliani, elegido nuevo presidente de la Federación Italiana de Fútbol\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "8550a861ac",
-   "t": "2026-12-16T17:38:05.507068+00:00",
-   "titular": "¡Huijsen, lesionado en la rodilla!",
-   "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
-   "medios": [
-    "Antena 3 Noticias",
-    "MARCA",
-    "Marca"
-   ],
-   "estilo": "Cartel neon",
-   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: ¡Huijsen, lesionado en la rodilla!\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "4827eb7b69",
    "t": "2026-12-16T17:38:05.507068+00:00",
@@ -562,7 +580,37 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Marruecos hace oficial el cese de Jorge Vilda dos meses después de fichar a Éric Blahic\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "98da5220cf",
+   "t": "2026-12-24T21:13:53.127539+00:00",
+   "titular": "Precios de entradas para el fútbol argentino en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmVCa0ZReG9vT0tNbXJOLWQ4S2l4TVQybElUQnB1SjVMRDIta0RKM1paM1pfWGJrVTBLcmxYWVNONXF6OE9YVDM0Tkl5SlBHVHBmTVI4MDR5M1J2bnFfN1pfSzhQclY2ME9WUjVRV1V6dTRNbnN0eFJvT3U5T3pxQWpCLUpmcFdQSHBLVzlPQUxUclg4c29CX0FpZzdlV3UxTkx0U0ZOUWo4UWRKamRsYjBTTHRDSE3SAbwBQVVfeXFMT3E0dmo4TkZyRURiQXZsM0o0MmN3cTVzXy1HTFUxTWhTd3NQMEl5S25EcFl2dEd3OGpkVFd0LUEyNWkwLTFsT054Ykd2TlVqZFJ1Z0VBaTRCMjZUT2NoNHRoWWowUFR0cHFZcFpZSGlBTzBFRjNMNU9qN3JveEZJT3p1OWJMZzJaLUZXOTQtbGZYbEUtR244S1NVNVVKTE1LY3l4OHFQT0lPLVlzYmk1NFROUFhKcWV5VXlBRWw?oc=5",
+   "medios": [
+    "Diario Panorama",
+    "Diario UNO",
+    "El Zonda",
+    "Olé",
+    "TeleSol Diario"
+   ],
+   "estilo": "Ilustracion cartoon",
+   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Precios de entradas para el fútbol argentino en 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "ef7c71db69",
+   "t": "2026-12-24T21:13:53.127539+00:00",
+   "titular": "La selección belga felicita la Navidad con una pulla a Estados Unidos por el Mundial",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXVJTlhrM2hUX09kRGl6bTdVVGJ3WmxQR1JlaG1GSWJJalgxMEZaMHdHcEQyZldCM3M3dEt2aFJiUmF5cW8tQW43azIwMHBQUkoxaFJXdmRqZ0dUX3BMeWxudFBKd21VdmFKcDYwVGpLb2FtQTNQVTJLZ1cxSzFLMzlaamZmYU9USG04aGt2UGJLWWZGQThmRkh0RjFyOS16SVptWHBGRko0akJjZGRtYUM3d2Ytdw?oc=5",
+   "medios": [
+    "El Tiempo",
+    "IUSPORT",
+    "Marca"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La selección belga felicita la Navidad con una pulla a Estados Unidos por el Mundial\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
