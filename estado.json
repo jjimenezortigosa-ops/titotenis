@@ -222,17 +222,44 @@
     "reaccion",
     "regalo"
    ]
+  },
+  "4f184589fb38d0f6": {
+   "t": "2026-12-24T08:39:54.705947+00:00",
+   "tk": [
+    "alemania",
+    "calentarse",
+    "fecha",
+    "fichaje",
+    "fichara",
+    "madrid",
+    "michael",
+    "olise",
+    "ponen",
+    "real",
+    "vuelve"
+   ]
+  },
+  "cd10ba4a2ba25aaa": {
+   "t": "2026-12-24T08:39:54.705947+00:00",
+   "tk": [
+    "altos",
+    "juegan",
+    "salarios",
+    "seis",
+    "tres",
+    "valencia"
+   ]
   }
  },
- "dia": "2026-12-23",
- "enviadas_hoy": 0,
+ "dia": "2026-12-24",
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Ilustracion cartoon",
   "Marcador de TV",
   "Cartel neon",
   "Ultima hora",
   "Duelo cara a cara",
-  "Portada de revista"
+  "Portada de revista",
+  "Dato impactante"
  ],
  "deportes_hoy": [
   "futbol",
@@ -240,20 +267,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "1defd4b6de",
-   "t": "2026-12-13T10:20:38.247809+00:00",
-   "titular": "Alcaraz vence al brasileño Guto Miguel en un partido de exhibición",
-   "enlace": "https://www.marca.com/tenis/2026/12/13/alcaraz-vence-brasileno-guto-miguel.html",
-   "medios": [
-    "AS Tenis",
-    "Marca",
-    "Marca Tenis"
-   ],
-   "estilo": "Ultima hora",
-   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Alcaraz vence al brasileño Guto Miguel en un partido de exhibición\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "c5f6912472",
    "t": "2026-12-14T17:18:38.435199+00:00",
@@ -537,7 +550,22 @@
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Supremo de España confirma condena a Rubiales por beso no consentido a Hermoso en el Mundial\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "4986713814",
+   "t": "2026-12-24T08:39:54.705947+00:00",
+   "titular": "\"Olise fichará por el Real Madrid\"",
+   "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266522/olise-fichara-real-madrid.html",
+   "medios": [
+    "Betsuites",
+    "Fichajes.net",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: \"Olise fichará por el Real Madrid\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
