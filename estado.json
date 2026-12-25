@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "8f7acd71bee21980": {
-   "t": "2026-12-22T09:57:52.491099+00:00",
-   "tk": [
-    "alternativa",
-    "delantero",
-    "endrick",
-    "fichaje",
-    "fija",
-    "laliga",
-    "milan",
-    "otro",
-    "roberto"
-   ]
-  },
   "5c71edf310c478c0": {
    "t": "2026-12-22T17:29:23.394945+00:00",
    "tk": [
@@ -264,6 +250,21 @@
     "pais",
     "quot",
     "somos"
+   ]
+  },
+  "5d2e3004ce329d69": {
+   "t": "2026-12-25T15:38:26.166599+00:00",
+   "tk": [
+    "barcelona",
+    "copa",
+    "dominio",
+    "guillem",
+    "laura",
+    "mantienen",
+    "nadal",
+    "pujol",
+    "rodriguez",
+    "triunfan"
    ]
   }
  },
@@ -582,5 +583,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
