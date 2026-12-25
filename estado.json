@@ -1,51 +1,5 @@
 {
  "vistos": {
-  "67b7e6e0a5c1c80b": {
-   "t": "2026-12-21T21:46:33.470710+00:00",
-   "tk": [
-    "cima",
-    "fangio",
-    "formula",
-    "historico",
-    "lidera",
-    "puesto",
-    "puso",
-    "quedo",
-    "ranking",
-    "supero",
-    "verstappen"
-   ]
-  },
-  "ce2f4d2d178e9a8a": {
-   "t": "2026-12-21T21:46:33.470710+00:00",
-   "tk": [
-    "antonelli",
-    "campeon",
-    "casco",
-    "conquistar",
-    "consagrarse",
-    "convertirse",
-    "despues",
-    "dias",
-    "durante",
-    "entrega",
-    "especial",
-    "formula"
-   ]
-  },
-  "d739007f1c83d1eb": {
-   "t": "2026-12-21T21:46:33.470710+00:00",
-   "tk": [
-    "enfrentarse",
-    "exhibicion",
-    "nadal",
-    "pistas",
-    "rafa",
-    "regresa",
-    "shelton",
-    "vegas"
-   ]
-  },
   "8f7acd71bee21980": {
    "t": "2026-12-22T09:57:52.491099+00:00",
    "tk": [
@@ -295,10 +249,26 @@
     "pone",
     "superar"
    ]
+  },
+  "84b1f66581b18813": {
+   "t": "2026-12-25T08:00:10.620874+00:00",
+   "tk": [
+    "colau",
+    "derecha",
+    "derrotaremos",
+    "discrepa",
+    "diverso",
+    "extrema",
+    "mensaje",
+    "nochebuena",
+    "pais",
+    "quot",
+    "somos"
+   ]
   }
  },
- "dia": "2026-12-24",
- "enviadas_hoy": 4,
+ "dia": "2026-12-25",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Duelo cara a cara",
   "Portada de revista",
@@ -612,5 +582,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
