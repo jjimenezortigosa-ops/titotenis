@@ -1,50 +1,5 @@
 {
  "vistos": {
-  "5c71edf310c478c0": {
-   "t": "2026-12-22T17:29:23.394945+00:00",
-   "tk": [
-    "acabo",
-    "anos",
-    "celebra",
-    "celebrar",
-    "condena",
-    "confirmacion",
-    "contra",
-    "cuatro",
-    "decirlo",
-    "despues",
-    "hermoso",
-    "jenni"
-   ]
-  },
-  "81ac9bca4f38eb0b": {
-   "t": "2026-12-22T17:29:23.394945+00:00",
-   "tk": [
-    "emotivo",
-    "fibra",
-    "jugadores",
-    "llegar",
-    "madrid",
-    "navideno",
-    "punto",
-    "queria",
-    "quot",
-    "real",
-    "toca",
-    "video"
-   ]
-  },
-  "fb3e5fe92931310d": {
-   "t": "2026-12-22T17:29:23.394945+00:00",
-   "tk": [
-    "gana",
-    "ingresa",
-    "justo",
-    "madrid",
-    "nadie",
-    "real"
-   ]
-  },
   "955a2f8df6cf123c": {
    "t": "2026-12-22T22:24:16.184105+00:00",
    "tk": [
@@ -265,6 +220,19 @@
     "pujol",
     "rodriguez",
     "triunfan"
+   ]
+  },
+  "36f85f188ce6a32a": {
+   "t": "2026-12-25T20:53:53.570680+00:00",
+   "tk": [
+    "alcaraz",
+    "bajo",
+    "carlos",
+    "circuito",
+    "mejor",
+    "presion",
+    "responde",
+    "tenista"
    ]
   }
  },
@@ -583,5 +551,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
