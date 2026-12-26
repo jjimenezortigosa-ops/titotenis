@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "182f906cb86e323f": {
-   "t": "2026-12-23T21:38:47.134771+00:00",
-   "tk": [
-    "amigo",
-    "campeon",
-    "colapinto",
-    "divertido",
-    "error",
-    "formula",
-    "franco",
-    "insolito",
-    "invisible",
-    "navideno",
-    "reaccion",
-    "regalo"
-   ]
-  },
   "4f184589fb38d0f6": {
    "t": "2026-12-24T08:39:54.705947+00:00",
    "tk": [
@@ -225,17 +208,50 @@
     "quot",
     "sedes"
    ]
+  },
+  "1f6d249f6934742d": {
+   "t": "2026-12-26T22:40:51.639523+00:00",
+   "tk": [
+    "2026",
+    "boxing",
+    "brighton",
+    "city",
+    "futbol",
+    "gano",
+    "goleo",
+    "goles",
+    "jornada",
+    "league",
+    "manchester",
+    "newcastle"
+   ]
+  },
+  "868d2829cf51574b": {
+   "t": "2026-12-26T22:40:51.639523+00:00",
+   "tk": [
+    "aparece",
+    "asencio",
+    "ceremonia",
+    "copa",
+    "focos",
+    "futures",
+    "inauguracion",
+    "laliga",
+    "muletas",
+    "presentacion",
+    "protagonista"
+   ]
   }
  },
  "dia": "2026-12-26",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Portada de revista",
   "Dato impactante",
   "Ultima hora",
   "Ilustracion cartoon",
   "Portada de revista",
-  "Marcador de TV"
+  "Marcador de TV",
+  "Cartel neon"
  ],
  "deportes_hoy": [
   "futbol",
@@ -243,20 +259,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "472fc12d0d",
-   "t": "2026-12-16T17:38:05.507068+00:00",
-   "titular": "El Salvador será sede del Mundial de Fútbol Playa 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDY3UURNNU93bWRNZTg1MGZ2SXRfNjk1RENMSG14UnV5WUNIME5VN3pLTEowOEZsM0VMRmZZX0dGcnk3Z1hlMTl4ZnY0Wi1IbFlZVkhYQzNUSTFLMGxCRllZWHhnN0FXbHB2UFlnLXhGVDc4WXpyUkpSVkNYVXo2VGs2VE84ZmdFUlMwRUtZa0NSMXpm0gGoAUFVX3lxTFAwcGJPRlNJeHVRLWg3Y3FOVEpyZTVwZnhxZ05KSmFPbkU2X1JIZnpJRzU0N05tZWpKMTh1NGNMaTBhMVM3ZEdNUDVxRjltbzZzZTJtR0tUZG5jcFhvc1JCSGNoUXBnR0VOZ1RyNFh2MEtsVFFReFFtYjBHWi02SmEtbEVFQXVWa2hDa1ZaM3EwR1FCMm5HNE1iZFlqTG5pcG43RWE2LVY2Vw?oc=5",
-   "medios": [
-    "Diario AS",
-    "Diario La Huella",
-    "El Gráfico"
-   ],
-   "estilo": "Ultima hora",
-   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Salvador será sede del Mundial de Fútbol Playa 2027\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "05c28e6b97",
    "t": "2026-12-17T16:53:51.839834+00:00",
@@ -541,7 +543,22 @@
    "estilo": "Marcador de TV",
    "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Dumfries: “Juego menos de lo que me gustaría”\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "5b6ea7104b",
+   "t": "2026-12-26T22:40:51.639523+00:00",
+   "titular": "Newcastle - Manchester City: resumen, resultado y goles del partido del Boxing Day de la Premier League de fútbol",
+   "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265837/newcastle-manchester-city-directo-sigue-partido-boxing-day-premier-league-futbol.html",
+   "medios": [
+    "AS",
+    "El Espectador",
+    "La Nación",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Cartel neon",
+   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Newcastle - Manchester City: resumen, resultado y goles del partido del Boxing Day de la Premier League de fútbol\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 4
 }
