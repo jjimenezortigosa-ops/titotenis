@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "924fbf99caefec0d": {
-   "t": "2026-12-23T09:13:46.740829+00:00",
-   "tk": [
-    "2026",
-    "asistencia",
-    "audiencia",
-    "barcelona",
-    "bate",
-    "gobal",
-    "madring",
-    "mejores",
-    "records"
-   ]
-  },
   "9e44b8b1583e954f": {
    "t": "2026-12-23T16:43:54.750724+00:00",
    "tk": [
@@ -201,17 +187,50 @@
     "records",
     "titulo"
    ]
+  },
+  "775c8ea4d96ffb31": {
+   "t": "2026-12-26T14:12:33.103340+00:00",
+   "tk": [
+    "afrontarlo",
+    "aviso",
+    "decido",
+    "dumfries",
+    "gustaria",
+    "juego",
+    "madrid",
+    "menos",
+    "mourinho",
+    "real",
+    "reflexiona",
+    "significa"
+   ]
+  },
+  "ce6980ee27329a29": {
+   "t": "2026-12-26T14:12:33.103340+00:00",
+   "tk": [
+    "2026",
+    "ciclista",
+    "deportista",
+    "equipe",
+    "frances",
+    "mbappe",
+    "mejor",
+    "noveno",
+    "paul",
+    "segun",
+    "seixas"
+   ]
   }
  },
  "dia": "2026-12-26",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Duelo cara a cara",
   "Portada de revista",
   "Dato impactante",
   "Ultima hora",
   "Ilustracion cartoon",
-  "Portada de revista"
+  "Portada de revista",
+  "Marcador de TV"
  ],
  "deportes_hoy": [
   "futbol",
@@ -219,20 +238,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "4827eb7b69",
-   "t": "2026-12-16T17:38:05.507068+00:00",
-   "titular": "Huijsen, adiós hasta enero",
-   "enlace": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/",
-   "medios": [
-    "AS",
-    "Diario AS",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Marcador de TV",
-   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Huijsen, adiós hasta enero\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "472fc12d0d",
    "t": "2026-12-16T17:38:05.507068+00:00",
@@ -516,7 +521,22 @@
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La selección belga felicita la Navidad con una pulla a Estados Unidos por el Mundial\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "05eb0991e4",
+   "t": "2026-12-26T14:12:33.103340+00:00",
+   "titular": "Dumfries: “Juego menos de lo que me gustaría”",
+   "enlace": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n/",
+   "medios": [
+    "AS",
+    "Estadio Deportivo",
+    "MARCA",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Dumfries: “Juego menos de lo que me gustaría”\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
