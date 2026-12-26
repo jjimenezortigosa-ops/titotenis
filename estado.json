@@ -1,51 +1,5 @@
 {
  "vistos": {
-  "955a2f8df6cf123c": {
-   "t": "2026-12-22T22:24:16.184105+00:00",
-   "tk": [
-    "2027",
-    "alpine",
-    "anuncia",
-    "colapinto",
-    "colores",
-    "confirmo",
-    "cuando",
-    "diseno",
-    "formula",
-    "franco",
-    "gucci",
-    "identidad"
-   ]
-  },
-  "d5e3820d6237897a": {
-   "t": "2026-12-22T22:24:16.184105+00:00",
-   "tk": [
-    "beso",
-    "caso",
-    "condena",
-    "confirma",
-    "consentido",
-    "consentimiento",
-    "espana",
-    "hermoso",
-    "jennifer",
-    "mundial",
-    "rubiales",
-    "supremo"
-   ]
-  },
-  "105b3af4965e8f8d": {
-   "t": "2026-12-22T22:24:16.184105+00:00",
-   "tk": [
-    "ataca",
-    "bajo",
-    "barca",
-    "hacienda",
-    "nuevo",
-    "operaciones",
-    "sospecha"
-   ]
-  },
   "924fbf99caefec0d": {
    "t": "2026-12-23T09:13:46.740829+00:00",
    "tk": [
@@ -234,9 +188,22 @@
     "responde",
     "tenista"
    ]
+  },
+  "e8d5351128c9d882": {
+   "t": "2026-12-26T07:09:48.827492+00:00",
+   "tk": [
+    "andrea",
+    "antonelli",
+    "kimi",
+    "llamado",
+    "nino",
+    "piloto",
+    "records",
+    "titulo"
+   ]
   }
  },
- "dia": "2026-12-25",
+ "dia": "2026-12-26",
  "enviadas_hoy": 0,
  "estilos_usados": [
   "Duelo cara a cara",
@@ -551,5 +518,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
