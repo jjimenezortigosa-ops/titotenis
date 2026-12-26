@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "9e44b8b1583e954f": {
-   "t": "2026-12-23T16:43:54.750724+00:00",
-   "tk": [
-    "invierno",
-    "mercado",
-    "necesidades",
-    "sevilla"
-   ]
-  },
   "182f906cb86e323f": {
    "t": "2026-12-23T21:38:47.134771+00:00",
    "tk": [
@@ -219,6 +210,20 @@
     "paul",
     "segun",
     "seixas"
+   ]
+  },
+  "b8b610b30330f958": {
+   "t": "2026-12-26T18:56:05.033430+00:00",
+   "tk": [
+    "cautos",
+    "decision",
+    "espanolas",
+    "fifa",
+    "final",
+    "louzan",
+    "pide",
+    "quot",
+    "sedes"
    ]
   }
  },
@@ -538,5 +543,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
