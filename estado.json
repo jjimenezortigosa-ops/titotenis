@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "4f184589fb38d0f6": {
-   "t": "2026-12-24T08:39:54.705947+00:00",
-   "tk": [
-    "alemania",
-    "calentarse",
-    "fecha",
-    "fichaje",
-    "fichara",
-    "madrid",
-    "michael",
-    "olise",
-    "ponen",
-    "real",
-    "vuelve"
-   ]
-  },
-  "cd10ba4a2ba25aaa": {
-   "t": "2026-12-24T08:39:54.705947+00:00",
-   "tk": [
-    "altos",
-    "juegan",
-    "salarios",
-    "seis",
-    "tres",
-    "valencia"
-   ]
-  },
   "d555151b469823f6": {
    "t": "2026-12-24T15:56:38.609538+00:00",
    "tk": [
@@ -254,17 +227,40 @@
     "seixas",
     "situacion"
    ]
+  },
+  "e380e52cb12ddec2": {
+   "t": "2026-12-27T15:39:54.428443+00:00",
+   "tk": [
+    "dabi",
+    "dhabi",
+    "honores",
+    "institucional",
+    "jeque",
+    "lamine",
+    "recepcion",
+    "recibido",
+    "yamal"
+   ]
+  },
+  "d73a5066f8a91fba": {
+   "t": "2026-12-27T15:39:54.428443+00:00",
+   "tk": [
+    "artem",
+    "dovbyk",
+    "final",
+    "tunel"
+   ]
   }
  },
  "dia": "2026-12-27",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Dato impactante",
   "Ultima hora",
   "Ilustracion cartoon",
   "Portada de revista",
   "Marcador de TV",
-  "Cartel neon"
+  "Cartel neon",
+  "Dato impactante"
  ],
  "deportes_hoy": [
   "futbol",
@@ -272,20 +268,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "05c28e6b97",
-   "t": "2026-12-17T16:53:51.839834+00:00",
-   "titular": "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
-   "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html",
-   "medios": [
-    "AS",
-    "Estadio Deportivo",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Duelo cara a cara",
-   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Marc Márquez hará el saque de honor en el Barça-Real Sociedad\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "b7c7fe6135",
    "t": "2026-12-17T16:53:51.839834+00:00",
@@ -571,7 +553,22 @@
    "estilo": "Cartel neon",
    "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Newcastle - Manchester City: resumen, resultado y goles del partido del Boxing Day de la Premier League de fútbol\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "e5ec639c3e",
+   "t": "2026-12-27T15:39:54.428443+00:00",
+   "titular": "Lamine Yamal, recibido con honores por un jeque en Abu Dabi",
+   "enlace": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQZjF5SEd2Vng5QW9veUhLN0JSaWI1RFhlTXZxZDNfSmlhLTVPc0NXemdnVWx0R3ZXbzh6VDZnNG9BekJtU0tWTm5abWU?oc=5",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "Mundo Deportivo",
+    "jadwallive.com"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Lamine Yamal, recibido con honores por un jeque en Abu Dabi\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
