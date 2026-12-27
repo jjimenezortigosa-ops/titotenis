@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "d555151b469823f6": {
-   "t": "2026-12-24T15:56:38.609538+00:00",
-   "tk": [
-    "blahic",
-    "cese",
-    "despues",
-    "eric",
-    "femenino",
-    "fichar",
-    "frente",
-    "hace",
-    "jorge",
-    "marruecos",
-    "meses",
-    "oficial"
-   ]
-  },
-  "987ecd4349d425ad": {
-   "t": "2026-12-24T15:56:38.609538+00:00",
-   "tk": [
-    "2027",
-    "champions",
-    "clasico",
-    "descenso",
-    "final",
-    "historico",
-    "rozando",
-    "superordenador"
-   ]
-  },
   "def56c2c00664e47": {
    "t": "2026-12-24T21:13:53.127539+00:00",
    "tk": [
@@ -249,6 +219,17 @@
     "dovbyk",
     "final",
     "tunel"
+   ]
+  },
+  "a1538807400963c8": {
+   "t": "2026-12-27T20:07:01.832432+00:00",
+   "tk": [
+    "alcaraz",
+    "kings",
+    "musetti",
+    "primer",
+    "rival",
+    "slam"
    ]
   }
  },
@@ -570,5 +551,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
