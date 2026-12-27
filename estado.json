@@ -241,10 +241,23 @@
     "presentacion",
     "protagonista"
    ]
+  },
+  "4a1290334d45ca8f": {
+   "t": "2026-12-27T08:37:36.188632+00:00",
+   "tk": [
+    "cambiar",
+    "ciclismo",
+    "fichaje",
+    "guerra",
+    "mundial",
+    "puede",
+    "seixas",
+    "situacion"
+   ]
   }
  },
- "dia": "2026-12-26",
- "enviadas_hoy": 2,
+ "dia": "2026-12-27",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Dato impactante",
   "Ultima hora",
@@ -560,5 +573,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 4
+ "info_hoy": 1
 }
