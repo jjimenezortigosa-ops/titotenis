@@ -1,69 +1,5 @@
 {
  "vistos": {
-  "def56c2c00664e47": {
-   "t": "2026-12-24T21:13:53.127539+00:00",
-   "tk": [
-    "2027",
-    "argentino",
-    "aumento",
-    "cancha",
-    "costara",
-    "cuanto",
-    "entradas",
-    "futbol",
-    "llega",
-    "oficializo",
-    "precio",
-    "precios"
-   ]
-  },
-  "1753b142f9678f4c": {
-   "t": "2026-12-24T21:13:53.127539+00:00",
-   "tk": [
-    "2026",
-    "belga",
-    "belgica",
-    "durante",
-    "estados",
-    "felicita",
-    "manda",
-    "mundial",
-    "navidad",
-    "polemica",
-    "pulla",
-    "saludo"
-   ]
-  },
-  "d1b4254c615ccb52": {
-   "t": "2026-12-24T21:13:53.127539+00:00",
-   "tk": [
-    "cohesionada",
-    "deporte",
-    "divisiones",
-    "ejemplo",
-    "espana",
-    "felipe",
-    "mundial",
-    "pone",
-    "superar"
-   ]
-  },
-  "84b1f66581b18813": {
-   "t": "2026-12-25T08:00:10.620874+00:00",
-   "tk": [
-    "colau",
-    "derecha",
-    "derrotaremos",
-    "discrepa",
-    "diverso",
-    "extrema",
-    "mensaje",
-    "nochebuena",
-    "pais",
-    "quot",
-    "somos"
-   ]
-  },
   "5d2e3004ce329d69": {
    "t": "2026-12-25T15:38:26.166599+00:00",
    "tk": [
@@ -231,17 +167,43 @@
     "rival",
     "slam"
    ]
+  },
+  "6c1307a6a7b06e33": {
+   "t": "2026-12-28T12:57:44.001863+00:00",
+   "tk": [
+    "cumbre",
+    "egipto",
+    "hamza",
+    "reunion",
+    "seleccionador"
+   ]
+  },
+  "067b55eae4fd98e7": {
+   "t": "2026-12-28T12:57:44.001863+00:00",
+   "tk": [
+    "2027",
+    "alcaraz",
+    "carlos",
+    "ganar",
+    "grand",
+    "mantenerme",
+    "objetivos",
+    "quot",
+    "sano",
+    "slam",
+    "titulos"
+   ]
   }
  },
- "dia": "2026-12-27",
+ "dia": "2026-12-28",
  "enviadas_hoy": 1,
  "estilos_usados": [
-  "Ultima hora",
   "Ilustracion cartoon",
   "Portada de revista",
   "Marcador de TV",
   "Cartel neon",
-  "Dato impactante"
+  "Dato impactante",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -249,21 +211,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "b7c7fe6135",
-   "t": "2026-12-17T16:53:51.839834+00:00",
-   "titular": "La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"",
-   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZzZkUWNoYllocDdpRWRVVk1OT2swYmV2cVFzUUVWbmNtUGhHcjlrMXMxUnUzaW13N1phXzRJSC1rYWY5c0w4SlFOYnh5Vk1SY2ZPWEN2WmxGb0VNNW0zQkJmd2x0TWt4Z1U5Mm1hZkNGZi1va3NZcDczZWdMdWdsMWY2c1FOMWdfNy1XdjR0VlFlZUx6M180UjlVZU0xb1RRYjhQR0oxb2RNb1RHeVJLdEgxTVJfWlFGM05zUVNZa0JISWV6cnZSRWtrZG5TZ0JxdHNOVnI1b3ctV1dZcHFBSFJTenFGNkQxeXNWMlI1Mzl5bFZHallDbFBEOFVTckUzcDlwNEx5T0xvNk9mQS0tR2NDOHByRkl4SE84?oc=5",
-   "medios": [
-    "C5N",
-    "Diario Uno Santa Fe",
-    "El Intransigente",
-    "FM del Sol - 100.5"
-   ],
-   "estilo": "Cartel neon",
-   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "de04efa709",
    "t": "2026-12-18T11:39:42.655361+00:00",
@@ -549,7 +496,21 @@
    "estilo": "Dato impactante",
    "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Lamine Yamal, recibido con honores por un jeque en Abu Dabi\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "cbd33320ea",
+   "t": "2026-12-28T12:57:44.001863+00:00",
+   "titular": "Cumbre de Hamza con el seleccionador de Egipto",
+   "enlace": "https://www.marca.com/futbol/barcelona/2026/12/28/cumbre-hamza-seleccionador-egipto.html",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Cumbre de Hamza con el seleccionador de Egipto\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
