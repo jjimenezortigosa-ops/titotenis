@@ -1,46 +1,5 @@
 {
  "vistos": {
-  "5d2e3004ce329d69": {
-   "t": "2026-12-25T15:38:26.166599+00:00",
-   "tk": [
-    "barcelona",
-    "copa",
-    "dominio",
-    "guillem",
-    "laura",
-    "mantienen",
-    "nadal",
-    "pujol",
-    "rodriguez",
-    "triunfan"
-   ]
-  },
-  "36f85f188ce6a32a": {
-   "t": "2026-12-25T20:53:53.570680+00:00",
-   "tk": [
-    "alcaraz",
-    "bajo",
-    "carlos",
-    "circuito",
-    "mejor",
-    "presion",
-    "responde",
-    "tenista"
-   ]
-  },
-  "e8d5351128c9d882": {
-   "t": "2026-12-26T07:09:48.827492+00:00",
-   "tk": [
-    "andrea",
-    "antonelli",
-    "kimi",
-    "llamado",
-    "nino",
-    "piloto",
-    "records",
-    "titulo"
-   ]
-  },
   "775c8ea4d96ffb31": {
    "t": "2026-12-26T14:12:33.103340+00:00",
    "tk": [
@@ -193,17 +152,68 @@
     "slam",
     "titulos"
    ]
+  },
+  "c421eda39c883e48": {
+   "t": "2026-12-29T13:10:19.389991+00:00",
+   "tk": [
+    "alguna",
+    "antes",
+    "derbi",
+    "entrena",
+    "estrena",
+    "garcia",
+    "grupo",
+    "joan",
+    "lamine",
+    "mascara",
+    "molestia",
+    "problemas"
+   ]
+  },
+  "f2b4d0b7346d7520": {
+   "t": "2026-12-29T13:10:19.389991+00:00",
+   "tk": [
+    "asencio",
+    "charla",
+    "delante",
+    "futures",
+    "infantil",
+    "infantiles",
+    "madrid",
+    "morder",
+    "motivadora",
+    "ponga",
+    "quot",
+    "real"
+   ]
+  },
+  "e4f307c7745ec57b": {
+   "t": "2026-12-29T13:10:19.389991+00:00",
+   "tk": [
+    "antes",
+    "athletic",
+    "entrena",
+    "jugador",
+    "novatada",
+    "pitarch",
+    "primer",
+    "primera",
+    "racing",
+    "sido",
+    "sufre",
+    "thiago"
+   ]
   }
  },
- "dia": "2026-12-28",
- "enviadas_hoy": 1,
+ "dia": "2026-12-29",
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Ilustracion cartoon",
-  "Portada de revista",
   "Marcador de TV",
   "Cartel neon",
   "Dato impactante",
-  "Portada de revista"
+  "Portada de revista",
+  "Ilustracion cartoon",
+  "Duelo cara a cara"
  ],
  "deportes_hoy": [
   "futbol",
@@ -211,34 +221,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "de04efa709",
-   "t": "2026-12-18T11:39:42.655361+00:00",
-   "titular": "Pedri y Xavi Espart, listos para jugar contra la Real Sociedad",
-   "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/pedri-xavi-espart-listos-jugar-real-sociedad.html",
-   "medios": [
-    "MARCA",
-    "Marca",
-    "SPORT"
-   ],
-   "estilo": "Ilustracion cartoon",
-   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Pedri y Xavi Espart, listos para jugar contra la Real Sociedad\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "881c943954",
-   "t": "2026-12-18T16:57:10.841264+00:00",
-   "titular": "Roberto Martínez será el nuevo seleccionador de Estados Unidos",
-   "enlace": "https://www.mundodeportivo.com/futbol/fichajes/20261218/1004264689/roberto-martinez-sera-nuevo-seleccionador-estados-unidos.html",
-   "medios": [
-    "Diario AS",
-    "Goal.com",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Ultima hora",
-   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Roberto Martínez será el nuevo seleccionador de Estados Unidos\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "7201b79a8b",
    "t": "2026-12-19T11:00:01.623730+00:00",
@@ -509,6 +491,34 @@
    ],
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Cumbre de Hamza con el seleccionador de Egipto\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "85aa383697",
+   "t": "2026-12-29T13:10:19.389991+00:00",
+   "titular": "Joan Garcia estrena la máscara con alguna molestia y Lamine se entrena sin problemas",
+   "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267862/joan-garcia-estrena-mascara-lamine-entrena-problemas.html",
+   "medios": [
+    "Marca",
+    "Mundo Deportivo",
+    "jadwallive.com"
+   ],
+   "estilo": "Ilustracion cartoon",
+   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Joan Garcia estrena la máscara con alguna molestia y Lamine se entrena sin problemas\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "612fe936e2",
+   "t": "2026-12-29T13:10:19.389991+00:00",
+   "titular": "La charla motivadora de Asencio a los infantiles de la Futures: &quot;A reventar al que se ponga por delante&quot;",
+   "enlace": "https://www.marca.com/futbol/real-madrid/2026/12/29/charla-motivadora-asencio-infantiles-futures-reventar-ponga-delante.html",
+   "medios": [
+    "MARCA",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La charla motivadora de Asencio a los infantiles de la Futures: &quot;A reventar al que se ponga por delante&quot;\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
   }
  ],
