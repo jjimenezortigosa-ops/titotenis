@@ -1,52 +1,5 @@
 {
  "vistos": {
-  "775c8ea4d96ffb31": {
-   "t": "2026-12-26T14:12:33.103340+00:00",
-   "tk": [
-    "afrontarlo",
-    "aviso",
-    "decido",
-    "dumfries",
-    "gustaria",
-    "juego",
-    "madrid",
-    "menos",
-    "mourinho",
-    "real",
-    "reflexiona",
-    "significa"
-   ]
-  },
-  "ce6980ee27329a29": {
-   "t": "2026-12-26T14:12:33.103340+00:00",
-   "tk": [
-    "2026",
-    "ciclista",
-    "deportista",
-    "equipe",
-    "frances",
-    "mbappe",
-    "mejor",
-    "noveno",
-    "paul",
-    "segun",
-    "seixas"
-   ]
-  },
-  "b8b610b30330f958": {
-   "t": "2026-12-26T18:56:05.033430+00:00",
-   "tk": [
-    "cautos",
-    "decision",
-    "espanolas",
-    "fifa",
-    "final",
-    "louzan",
-    "pide",
-    "quot",
-    "sedes"
-   ]
-  },
   "1f6d249f6934742d": {
    "t": "2026-12-26T22:40:51.639523+00:00",
    "tk": [
@@ -203,17 +156,67 @@
     "sufre",
     "thiago"
    ]
+  },
+  "58fe25256bd5f248": {
+   "t": "2026-12-29T20:48:53.608646+00:00",
+   "tk": [
+    "akhomach",
+    "cesion",
+    "cierra",
+    "cifras",
+    "fichaje",
+    "hace",
+    "ilias",
+    "jugador",
+    "nuevo",
+    "oficial",
+    "oficializa",
+    "oficialmente"
+   ]
+  },
+  "d66d2bb1ae80a032": {
+   "t": "2026-12-29T20:48:53.608646+00:00",
+   "tk": [
+    "akhomach",
+    "cedido",
+    "compra",
+    "exblaugrana",
+    "ilias",
+    "incorpora",
+    "jugador",
+    "llega",
+    "obligatoria",
+    "oficial",
+    "valencia",
+    "villarreal"
+   ]
+  },
+  "cead16518475f165": {
+   "t": "2026-12-29T20:48:53.608646+00:00",
+   "tk": [
+    "acaba",
+    "betis",
+    "campeon",
+    "encima",
+    "futures",
+    "liga",
+    "madrid",
+    "pasa",
+    "proclama",
+    "real",
+    "sueno"
+   ]
   }
  },
  "dia": "2026-12-29",
- "enviadas_hoy": 2,
+ "enviadas_hoy": 4,
  "estilos_usados": [
-  "Marcador de TV",
-  "Cartel neon",
   "Dato impactante",
   "Portada de revista",
   "Ilustracion cartoon",
-  "Duelo cara a cara"
+  "Duelo cara a cara",
+  "Marcador de TV",
+  "Dato impactante"
  ],
  "deportes_hoy": [
   "futbol",
@@ -221,37 +224,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "7201b79a8b",
-   "t": "2026-12-19T11:00:01.623730+00:00",
-   "titular": "Mourinho: \"¿Endrick? Si la puerta estaba cerrada, ahora está más cerrada todavía\"",
-   "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264864/mourinho-puerta-cerrada-cerrada-todavia.html",
-   "medios": [
-    "AS",
-    "DAZN",
-    "EL PAÍS",
-    "El Español",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Marcador de TV",
-   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Mourinho: \"¿Endrick? Si la puerta estaba cerrada, ahora está más cerrada todavía\"\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "6523d106c4",
-   "t": "2026-12-19T11:00:01.623730+00:00",
-   "titular": "LaLiga pone en valor el histórico récord de Simeone",
-   "enlace": "https://www.marca.com/futbol/atletico/2026/12/19/laliga-pone-valor-historico-record-simeone.html",
-   "medios": [
-    "MARCA",
-    "Marca",
-    "Momento Deportivo RD",
-    "Servimedia"
-   ],
-   "estilo": "Dato impactante",
-   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: LaLiga pone en valor el histórico récord de Simeone\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "dbac59d128",
    "t": "2026-12-19T15:50:06.804539+00:00",
@@ -520,7 +492,36 @@
    "estilo": "Duelo cara a cara",
    "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: La charla motivadora de Asencio a los infantiles de la Futures: &quot;A reventar al que se ponga por delante&quot;\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "bde4ecd176",
+   "t": "2026-12-29T20:48:53.608646+00:00",
+   "titular": "El Valencia oficializa el fichaje de Ilias Akhomach",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVZCN1ZFbGtUMmlrS1FkRk00TUwtUnJJd1NpOEZUSnEySnFMQXBEcTJiam9DdkJ1VG1pRWhwMzZ1T2cyWHM1TWxxaEN0VmpoU0ZpY3B0RTIzUWdwbkdlVmdFMWxvbXFPQWI5NWZvOFlwSkI1MGF4NERYUzBlelFmRGk1bnUxelBKSmZUaVlEYlFjVjVnM0NoOXRJTWt1emRmUU9xVjgtajBEdzdnN0ZtTzFHSmV3YlJJVzE0SW5R0gHSAUFVX3lxTE5tTmlkdnhmZU9vdUhOVWZOQ2Y2akFtaTBhMkVaZmRJMU9VZ0oyYzNJZHg1Y2d5V0QzbThYTGE4Y29ndkF2NXl2MzJKTm9vQVJWcURtWHVWcWo4Q3pTb25sS1UxUkM4a2JJcDRscXdaTkE2UWNXQ3pHUVpIb3Rtenh6LWpUc3VtZ3ZjamFweVhaLWNJdU9jTU9aVG8waXZvZW5PSXdQUUN5TGhDMjkySk5uT0NYQ2I4d3Awa09FcWFoTzBkeEF1YmZ4Q2RldVlaM1FiZw?oc=5",
+   "medios": [
+    "Cadena SER",
+    "Estadio Deportivo",
+    "Las Provincias",
+    "MARCA"
+   ],
+   "estilo": "Marcador de TV",
+   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El Valencia oficializa el fichaje de Ilias Akhomach\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "bc8f210017",
+   "t": "2026-12-29T20:48:53.608646+00:00",
+   "titular": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
+   "enlace": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261229/1004268065/oficial-ilias-akhomach-llega-valencia-cedido-compra-obligatoria.html",
+   "medios": [
+    "La Vanguardia",
+    "Marca",
+    "Mundo Deportivo"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
