@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "a1538807400963c8": {
-   "t": "2026-12-27T20:07:01.832432+00:00",
-   "tk": [
-    "alcaraz",
-    "kings",
-    "musetti",
-    "primer",
-    "rival",
-    "slam"
-   ]
-  },
   "6c1307a6a7b06e33": {
    "t": "2026-12-28T12:57:44.001863+00:00",
    "tk": [
@@ -196,6 +185,21 @@
     "motogp",
     "quot",
     "tambien"
+   ]
+  },
+  "ddfaa8fe696a2848": {
+   "t": "2026-12-30T22:30:03.136398+00:00",
+   "tk": [
+    "derriba",
+    "derrota",
+    "djokovic",
+    "gordo",
+    "lleva",
+    "millones",
+    "musetti",
+    "premio",
+    "riad",
+    "seis"
    ]
   }
  },
@@ -513,5 +517,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 3
 }
