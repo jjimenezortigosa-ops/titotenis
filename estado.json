@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "e380e52cb12ddec2": {
-   "t": "2026-12-27T15:39:54.428443+00:00",
-   "tk": [
-    "dabi",
-    "dhabi",
-    "honores",
-    "institucional",
-    "jeque",
-    "lamine",
-    "recepcion",
-    "recibido",
-    "yamal"
-   ]
-  },
-  "d73a5066f8a91fba": {
-   "t": "2026-12-27T15:39:54.428443+00:00",
-   "tk": [
-    "artem",
-    "dovbyk",
-    "final",
-    "tunel"
-   ]
-  },
   "a1538807400963c8": {
    "t": "2026-12-27T20:07:01.832432+00:00",
    "tk": [
@@ -190,17 +167,47 @@
     "semanales",
     "tenido"
    ]
+  },
+  "b6af665d98d94189": {
+   "t": "2026-12-30T16:37:43.465030+00:00",
+   "tk": [
+    "accidente",
+    "arquero",
+    "bebe",
+    "brasileno",
+    "brasilero",
+    "buzios",
+    "consternado",
+    "diogenes",
+    "fallece",
+    "familia",
+    "futbol",
+    "junto"
+   ]
+  },
+  "57eec7839a6548b4": {
+   "t": "2026-12-30T16:37:43.465030+00:00",
+   "tk": [
+    "850cc",
+    "ganado",
+    "habria",
+    "marc",
+    "marquez",
+    "motogp",
+    "quot",
+    "tambien"
+   ]
   }
  },
  "dia": "2026-12-30",
- "enviadas_hoy": 1,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Portada de revista",
   "Ilustracion cartoon",
   "Duelo cara a cara",
   "Marcador de TV",
   "Dato impactante",
-  "Cartel neon"
+  "Cartel neon",
+  "Ultima hora"
  ],
  "deportes_hoy": [
   "futbol",
@@ -208,21 +215,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "b4e198473d",
-   "t": "2026-12-21T13:21:39.238485+00:00",
-   "titular": "Apelación retira la multa al Barça por Julián Alvarez",
-   "enlace": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n/",
-   "medios": [
-    "20 Minutos",
-    "AS",
-    "Cadena SER",
-    "Món Esport"
-   ],
-   "estilo": "Ultima hora",
-   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Apelación retira la multa al Barça por Julián Alvarez\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "a6377f482d",
    "t": "2026-12-21T21:46:33.470710+00:00",
@@ -503,7 +495,23 @@
    "estilo": "Cartel neon",
    "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Tragedia en Brasil: desaparece el portero del Santos tras un accidente náutico\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "659ffbdb53",
+   "t": "2026-12-30T16:37:43.465030+00:00",
+   "titular": "El fútbol brasileño consternado por la muerte de portero del Santos",
+   "enlace": "https://www.mundodeportivo.com/futbol/20261230/1004268398/futbol-brasileno-consternado-muerte-portero-santos.html",
+   "medios": [
+    "Diario de Santiago",
+    "EFE - Agencia de noticias",
+    "EL UNIVERSAL",
+    "Mundo Deportivo",
+    "RPP Noticias"
+   ],
+   "estilo": "Ultima hora",
+   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El fútbol brasileño consternado por la muerte de portero del Santos\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
