@@ -1,31 +1,5 @@
 {
  "vistos": {
-  "6c1307a6a7b06e33": {
-   "t": "2026-12-28T12:57:44.001863+00:00",
-   "tk": [
-    "cumbre",
-    "egipto",
-    "hamza",
-    "reunion",
-    "seleccionador"
-   ]
-  },
-  "067b55eae4fd98e7": {
-   "t": "2026-12-28T12:57:44.001863+00:00",
-   "tk": [
-    "2027",
-    "alcaraz",
-    "carlos",
-    "ganar",
-    "grand",
-    "mantenerme",
-    "objetivos",
-    "quot",
-    "sano",
-    "slam",
-    "titulos"
-   ]
-  },
   "c421eda39c883e48": {
    "t": "2026-12-29T13:10:19.389991+00:00",
    "tk": [
@@ -218,17 +192,64 @@
     "retira",
     "tobillo"
    ]
+  },
+  "1fa6188df46b5989": {
+   "t": "2026-12-31T18:13:24.906853+00:00",
+   "tk": [
+    "baja",
+    "base",
+    "cinco",
+    "delantero",
+    "dias",
+    "endrick",
+    "estar",
+    "estara",
+    "fractura",
+    "izquierdo",
+    "lesionado",
+    "madrid"
+   ]
+  },
+  "58988e9b7a1df11a": {
+   "t": "2026-12-31T18:13:24.906853+00:00",
+   "tk": [
+    "atencion",
+    "cuales",
+    "estadisticas",
+    "ficha",
+    "gabriel",
+    "goles",
+    "jugador",
+    "llamo",
+    "madrid",
+    "nuevo",
+    "oficial",
+    "quien"
+   ]
+  },
+  "3fad339fe6fe0f5f": {
+   "t": "2026-12-31T18:13:24.906853+00:00",
+   "tk": [
+    "anos",
+    "arbitral",
+    "campeonato",
+    "castiga",
+    "error",
+    "final",
+    "mundo",
+    "sivanandan"
+   ]
   }
  },
  "dia": "2026-12-31",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Ilustracion cartoon",
-  "Duelo cara a cara",
   "Marcador de TV",
   "Dato impactante",
   "Cartel neon",
-  "Ultima hora"
+  "Ultima hora",
+  "Duelo cara a cara",
+  "Portada de revista"
  ],
  "deportes_hoy": [
   "futbol",
@@ -236,35 +257,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "a6377f482d",
-   "t": "2026-12-21T21:46:33.470710+00:00",
-   "titular": "Un ranking puso a Verstappen en la cima de la Fórmula 1: en qué puesto quedó Fangio",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNy1DbG5rWWhaQTJ5eUFYV0s0M1U3c1Z3SUJ3VkZCRWtOTXlybW4tSUoyeFBjSGRuRHI3Smk5eTFFbUFRdklMZ0czcE02eE5DUElvb3BuT1ljU096SDVtUzJCcWpMT2VPenNlQ29oZGtvaHpuWTF6N3ZWaFdZa3ZCMm03UnNuTXRMWUNhbENsaFl1VXY3ay02UTdXNEstLU1jcGRBdzlKMzBCcFFyUGE4dVVzLWJFdTQ?oc=5",
-   "medios": [
-    "Agenda Salta",
-    "Del Sur Diario",
-    "El Zonda"
-   ],
-   "estilo": "Ilustracion cartoon",
-   "prompt": "Crea un ilustracion estilo dibujo animado vibrante 9:16 de los protagonistas, expresivos, con titular en bocadillo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Un ranking puso a Verstappen en la cima de la Fórmula 1: en qué puesto quedó Fangio\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "41c72ce18d",
-   "t": "2026-12-21T21:46:33.470710+00:00",
-   "titular": "Kimi Antonelli fue recibido por el papa León en el Vaticano, dos días después de convertirse en el campeón mundial más joven de la Fórmula 1",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNm5HWFdxdDF2TTlSQjJ0YlQ0bmlDOXRidTVrNV9VdnVSR2dyMlExNDg5aURfOEFOQnpqMTVOR2NBdTZWUEhzUFlrTzZUdXI5cTlORFBRYnk4bzFia2o2WnN3NFF4SE5TU0N0RmhDM0tKM3Vxb19xb2d6RC11WUFkX3p4TkhxTTVrVlZ6OFpqd0lLOWdxbGc1ZUMtY3RwMHNhbElTVllNeUI3SUNkX0lZTF9hdlBuQ24tdklCeXNocEtJWGFnb0VuaXNHdGZ0QQ?oc=5",
-   "medios": [
-    "ContraRéplica",
-    "Informat.ro",
-    "Noticias - Énfasis",
-    "Radio Mitre"
-   ],
-   "estilo": "Marcador de TV",
-   "prompt": "Crea un cartel 9:16 con aspecto de marcador de television: resultado grande, escudos o banderas, barra inferior con datos clave, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Kimi Antonelli fue recibido por el papa León en el Vaticano, dos días después de convertirse en el campeón mundial más joven de la Fórmula 1\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "39988dc6a7",
    "t": "2026-12-22T17:29:23.394945+00:00",
@@ -532,7 +524,41 @@
    "estilo": "Ultima hora",
    "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El fútbol brasileño consternado por la muerte de portero del Santos\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "e87997a1ad",
+   "t": "2026-12-31T18:13:24.906853+00:00",
+   "titular": "Otro palo para Endrick: lesionado de tres a cinco meses",
+   "enlace": "https://as.com/futbol/primera/otro-palo-para-endrick-lesionado-de-tres-a-cinco-meses-f202612-n/",
+   "medios": [
+    "AS",
+    "Cadena SER",
+    "Diario AS",
+    "EL PAÍS",
+    "El Debate",
+    "El Español",
+    "OkDiario"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Otro palo para Endrick: lesionado de tres a cinco meses\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "0c133e035d",
+   "t": "2026-12-31T18:13:24.906853+00:00",
+   "titular": "Oficial: JJ Gabriel, al Real Madrid",
+   "enlace": "https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n/",
+   "medios": [
+    "365Scores",
+    "AS",
+    "Cadena SER",
+    "Eurosport",
+    "Marca"
+   ],
+   "estilo": "Portada de revista",
+   "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Oficial: JJ Gabriel, al Real Madrid\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
