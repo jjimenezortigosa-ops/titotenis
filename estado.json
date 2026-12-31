@@ -201,10 +201,27 @@
     "riad",
     "seis"
    ]
+  },
+  "72f28a3c10e0e454": {
+   "t": "2026-12-31T10:36:43.399813+00:00",
+   "tk": [
+    "2026",
+    "courtois",
+    "deja",
+    "derecho",
+    "entrenamiento",
+    "foto",
+    "madrid",
+    "molestias",
+    "navideno",
+    "real",
+    "retira",
+    "tobillo"
+   ]
   }
  },
- "dia": "2026-12-30",
- "enviadas_hoy": 2,
+ "dia": "2026-12-31",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Ilustracion cartoon",
   "Duelo cara a cara",
@@ -517,5 +534,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 3
+ "info_hoy": 1
 }
