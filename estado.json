@@ -1,56 +1,5 @@
 {
  "vistos": {
-  "c421eda39c883e48": {
-   "t": "2026-12-29T13:10:19.389991+00:00",
-   "tk": [
-    "alguna",
-    "antes",
-    "derbi",
-    "entrena",
-    "estrena",
-    "garcia",
-    "grupo",
-    "joan",
-    "lamine",
-    "mascara",
-    "molestia",
-    "problemas"
-   ]
-  },
-  "f2b4d0b7346d7520": {
-   "t": "2026-12-29T13:10:19.389991+00:00",
-   "tk": [
-    "asencio",
-    "charla",
-    "delante",
-    "futures",
-    "infantil",
-    "infantiles",
-    "madrid",
-    "morder",
-    "motivadora",
-    "ponga",
-    "quot",
-    "real"
-   ]
-  },
-  "e4f307c7745ec57b": {
-   "t": "2026-12-29T13:10:19.389991+00:00",
-   "tk": [
-    "antes",
-    "athletic",
-    "entrena",
-    "jugador",
-    "novatada",
-    "pitarch",
-    "primer",
-    "primera",
-    "racing",
-    "sido",
-    "sufre",
-    "thiago"
-   ]
-  },
   "58fe25256bd5f248": {
    "t": "2026-12-29T20:48:53.608646+00:00",
    "tk": [
@@ -252,17 +201,49 @@
     "three",
     "zverev"
    ]
+  },
+  "5be74c483c415be2": {
+   "t": "2027-01-01T20:35:04.740465+00:00",
+   "tk": [
+    "anos",
+    "arthur",
+    "brasileno",
+    "club",
+    "delantero",
+    "dolor",
+    "futbol",
+    "jugador",
+    "luto",
+    "mamelodi",
+    "muere",
+    "muerte"
+   ]
+  },
+  "e8be78ff2b52a863": {
+   "t": "2027-01-01T20:35:04.740465+00:00",
+   "tk": [
+    "antes",
+    "barcelona",
+    "cara",
+    "derbi",
+    "detallazo",
+    "flick",
+    "gavi",
+    "rcde",
+    "sarabia",
+    "stadium"
+   ]
   }
  },
  "dia": "2027-01-01",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 1,
  "estilos_usados": [
-  "Marcador de TV",
   "Dato impactante",
   "Cartel neon",
   "Ultima hora",
   "Duelo cara a cara",
-  "Portada de revista"
+  "Portada de revista",
+  "Cartel neon"
  ],
  "deportes_hoy": [
   "futbol",
@@ -270,25 +251,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "39988dc6a7",
-   "t": "2026-12-22T17:29:23.394945+00:00",
-   "titular": "Jenni Hermoso: «Después de más de tres años, por fin puedo decirlo: se acabó»",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbXJxOTJYODQ1bFdjcFlPczJES0VjSVBzXzZtVTdOUzI4QXB1TXdDQkNtbFBtcE5mR1h1aGI4cTROS3FyQkdHQ2lmbkhhOTZ5eWFzS2M0NTFTX0ZIZ1I2MjBUZnBwSWZHZHpaQkFFVDBkUE43RjhGZFFMaklWQzg0S251czVlQ0FhSnk4Q2l3LXNsTDFPT2hBbndTc1QzeGhTUVJxVGVqSlNmdEpscU9fQ1VQYmp2Um1xeldQZmRJT21DUUZMdVNvRFJEdUJGTGdHblE?oc=5",
-   "medios": [
-    "ABC",
-    "EL PAÍS",
-    "El Español",
-    "El Periódico",
-    "Elplural.com",
-    "Estadio Deportivo",
-    "La Razón",
-    "Marca"
-   ],
-   "estilo": "Cartel neon",
-   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Jenni Hermoso: «Después de más de tres años, por fin puedo decirlo: se acabó»\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "b253c460ce",
    "t": "2026-12-22T17:29:23.394945+00:00",
@@ -571,7 +533,22 @@
    "estilo": "Portada de revista",
    "prompt": "Crea un portada de revista deportiva 9:16, retrato grande del protagonista, titular llamativo y 2 subtitulares, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Oficial: JJ Gabriel, al Real Madrid\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "78526cac93",
+   "t": "2027-01-01T20:35:04.740465+00:00",
+   "titular": "Muere a los 24 años el jugador brasileño Arthur Sales, del club Mamelodi Sundowns",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaE8yc1NVTFhhcVhsVEswbGhTc1ZLZFJJek5iZDdVM01iT3o1WndPZmJZclRuX0J6aHE3eWV3MnByX09aaEtZYVNFcXltYlJMa0VDNHA0MEM3XzlHOWNXa0c5Xy1SckZDdGdEMzNlY0UxYmE1aEpqTDZpQ3BkRVZsYmNDa1lFbjJOS0RodndieFJEbTdnUEhiZmwwTU56QlBQN19DZ3JIV3h2UnpDbHQyY3daWnFrcmN6UHpfMzVkei04SER2anhKcDhCMWw4MVJYWEHSAdcBQVVfeXFMUGxleHNOMnRHNU1lVEZBalR1ZXFPb1c1WUszdmRBSzR5OGxoTXdTell6b2NGenVmcEhhZzBsenJaRWJmLTZCS29SQTR0OXFNS2hRcmJfSVlOSnhpVkhTVGx4cEh2eFhDd1J1R092cWVGSXhtNU00VkJLT0s4UUR3M3ZBNEluUnl3Q1E5Zjc1WWFCczVINUFLc3JzeHE4X2ppOUVKREdvTXdSLUtYVk1mM0NXY2stQm52QkRCek5fT0xncWpyZ0s1ZzRmbTNJNG1SWEhnQXpuSDA?oc=5",
+   "medios": [
+    "Crónica",
+    "Diario Huarpe",
+    "El Periódico de Aragón",
+    "Heraldo de Aragón"
+   ],
+   "estilo": "Cartel neon",
+   "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Muere a los 24 años el jugador brasileño Arthur Sales, del club Mamelodi Sundowns\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
