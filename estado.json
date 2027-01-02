@@ -1,55 +1,5 @@
 {
  "vistos": {
-  "58fe25256bd5f248": {
-   "t": "2026-12-29T20:48:53.608646+00:00",
-   "tk": [
-    "akhomach",
-    "cesion",
-    "cierra",
-    "cifras",
-    "fichaje",
-    "hace",
-    "ilias",
-    "jugador",
-    "nuevo",
-    "oficial",
-    "oficializa",
-    "oficialmente"
-   ]
-  },
-  "d66d2bb1ae80a032": {
-   "t": "2026-12-29T20:48:53.608646+00:00",
-   "tk": [
-    "akhomach",
-    "cedido",
-    "compra",
-    "exblaugrana",
-    "ilias",
-    "incorpora",
-    "jugador",
-    "llega",
-    "obligatoria",
-    "oficial",
-    "valencia",
-    "villarreal"
-   ]
-  },
-  "cead16518475f165": {
-   "t": "2026-12-29T20:48:53.608646+00:00",
-   "tk": [
-    "acaba",
-    "betis",
-    "campeon",
-    "encima",
-    "futures",
-    "liga",
-    "madrid",
-    "pasa",
-    "proclama",
-    "real",
-    "sueno"
-   ]
-  },
   "65504a3c5b0cb833": {
    "t": "2026-12-30T08:42:59.074565+00:00",
    "tk": [
@@ -233,10 +183,27 @@
     "sarabia",
     "stadium"
    ]
+  },
+  "f4952b8d33e75c61": {
+   "t": "2027-01-02T08:33:04.734356+00:00",
+   "tk": [
+    "anos",
+    "doble",
+    "firma",
+    "historico",
+    "impensable",
+    "james",
+    "lebron",
+    "logra",
+    "longevo",
+    "propio",
+    "record",
+    "rompe"
+   ]
   }
  },
- "dia": "2027-01-01",
- "enviadas_hoy": 1,
+ "dia": "2027-01-02",
+ "enviadas_hoy": 0,
  "estilos_usados": [
   "Dato impactante",
   "Cartel neon",
@@ -550,5 +517,5 @@
    "estado": "pendiente"
   }
  ],
- "info_hoy": 2
+ "info_hoy": 1
 }
