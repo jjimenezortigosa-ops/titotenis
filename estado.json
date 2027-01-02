@@ -1,35 +1,5 @@
 {
  "vistos": {
-  "65504a3c5b0cb833": {
-   "t": "2026-12-30T08:42:59.074565+00:00",
-   "tk": [
-    "accidente",
-    "bebe",
-    "brasil",
-    "companero",
-    "desaparece",
-    "diogenes",
-    "helicoptero",
-    "hijo",
-    "madre",
-    "muere",
-    "mueren",
-    "muerto"
-   ]
-  },
-  "85bea5c47fdc8d00": {
-   "t": "2026-12-30T08:42:59.074565+00:00",
-   "tk": [
-    "futbolista",
-    "libras",
-    "pedir",
-    "penso",
-    "perdon",
-    "retirarse",
-    "semanales",
-    "tenido"
-   ]
-  },
   "b6af665d98d94189": {
    "t": "2026-12-30T16:37:43.465030+00:00",
    "tk": [
@@ -200,17 +170,62 @@
     "record",
     "rompe"
    ]
+  },
+  "fbc6cda18d9ef35a": {
+   "t": "2027-01-02T15:48:36.812733+00:00",
+   "tk": [
+    "alvaro",
+    "atletico",
+    "contra",
+    "garcia",
+    "goles",
+    "inaugura",
+    "jornada",
+    "laliga",
+    "madrid",
+    "partido",
+    "rayo",
+    "resultado"
+   ]
+  },
+  "234eec416007021e": {
+   "t": "2027-01-02T15:48:36.812733+00:00",
+   "tk": [
+    "2027",
+    "asalto",
+    "atletico",
+    "estrena",
+    "estreno",
+    "firman",
+    "ganando",
+    "giuliano",
+    "inaugura",
+    "julian",
+    "salva",
+    "simeone"
+   ]
+  },
+  "a2b0d6cd36c88e59": {
+   "t": "2027-01-02T15:48:36.812733+00:00",
+   "tk": [
+    "acumulan",
+    "bajas",
+    "entrar",
+    "lista",
+    "rodrygo",
+    "sigue"
+   ]
   }
  },
  "dia": "2027-01-02",
- "enviadas_hoy": 0,
+ "enviadas_hoy": 2,
  "estilos_usados": [
-  "Dato impactante",
-  "Cartel neon",
   "Ultima hora",
   "Duelo cara a cara",
   "Portada de revista",
-  "Cartel neon"
+  "Cartel neon",
+  "Dato impactante",
+  "Duelo cara a cara"
  ],
  "deportes_hoy": [
   "futbol",
@@ -218,35 +233,6 @@
   "tenis"
  ],
  "cola": [
-  {
-   "id": "b253c460ce",
-   "t": "2026-12-22T17:29:23.394945+00:00",
-   "titular": "El vídeo más navideño y emotivo de los jugadores del Real Madrid",
-   "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261222/1004266063/video-navideno-emotivo-jugadores-real-madrid.html",
-   "medios": [
-    "MARCA",
-    "Marca",
-    "Mundo Deportivo"
-   ],
-   "estilo": "Ultima hora",
-   "prompt": "Crea un cartel estilo alerta de ultima hora 9:16: banda roja URGENTE, foto del protagonista en blanco y negro con acento de color, titular directo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El vídeo más navideño y emotivo de los jugadores del Real Madrid\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
-  {
-   "id": "d34d653fc7",
-   "t": "2026-12-22T22:24:16.184105+00:00",
-   "titular": "Alpine confirmó que presentará su nuevo diseño de la Fórmula 1 para el 2027 con identidad Gucci",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2g1dzc0aFJ4ell1cTNqWGk1dGd1SVRTR3Zsc2Q2SXRCVXhlMHB0VHB3dGMtUnZmUmhfS2VrdDlEejhYR045cTd2ejJCSWh2d2hmc3BaLVBIQXl3a2Z0QVh6TThyWWZHeGNvYnVUQnRsUzlKVVJOLW8yZlhzWElPR2c3QU9PRlQtb0hJTF94U2s1LUQweEpSX2NPSTRiaHVpajFtMzQ0c21uRHVlUHhyYVdqRF9wQmIwa1l2RjZOaW5ndXMzRkNSbVNWR215SU0?oc=5",
-   "medios": [
-    "Agencia Noticias Argentinas",
-    "Diario Neuquino",
-    "La 100",
-    "Mercado Negro"
-   ],
-   "estilo": "Duelo cara a cara",
-   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Alpine confirmó que presentará su nuevo diseño de la Fórmula 1 para el 2027 con identidad Gucci\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
-   "estado": "pendiente"
-  },
   {
    "id": "cf9dded60f",
    "t": "2026-12-22T22:24:16.184105+00:00",
@@ -515,7 +501,37 @@
    "estilo": "Cartel neon",
    "prompt": "Crea un cartel vertical 9:16, fondo oscuro con colores neon intensos, tipografia enorme, foto realista de los protagonistas, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: Muere a los 24 años el jugador brasileño Arthur Sales, del club Mamelodi Sundowns\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
    "estado": "pendiente"
+  },
+  {
+   "id": "0cd90e96fb",
+   "t": "2027-01-02T15:48:36.812733+00:00",
+   "titular": "El 1x1 del Atlético de Madrid contra el Rayo Vallecano",
+   "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20270102/1004269164/1x1-atletico-madrid-rayo-vallecano.html",
+   "medios": [
+    "AS",
+    "Cadena SER",
+    "MARCA",
+    "Mundo Deportivo",
+    "VAVEL.com"
+   ],
+   "estilo": "Dato impactante",
+   "prompt": "Crea un cartel minimalista 9:16 con una cifra gigante (record, puntos, goles) y una frase corta debajo, fondo de color liso, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: El 1x1 del Atlético de Madrid contra el Rayo Vallecano\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
+  },
+  {
+   "id": "3651cc1876",
+   "t": "2027-01-02T15:48:36.812733+00:00",
+   "titular": "1-2: El Atlético estrena 2027 ganando en Vallecas",
+   "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20270102/1004269171/1-2-atletico-estrena-2027-ganando-vallecas.html",
+   "medios": [
+    "ESdiario",
+    "Mundo Deportivo",
+    "jadwallive.com"
+   ],
+   "estilo": "Duelo cara a cara",
+   "prompt": "Crea un imagen 9:16 dividida en dos mitades enfrentadas con los dos protagonistas, un VS central y las estadisticas debajo, marca TimeToTennis (logo abajo). Estructura del texto: frase epica corta arriba y, debajo, un subtitulo con el dato clave (protagonista = el ganador). Escudos y logos reales de los equipos. Tema de partida: 1-2: El Atlético estrena 2027 ganando en Vallecas\nSi la noticia da para ello, haz 2-4 imagenes del mismo estilo (portada, dato clave, contexto).\nDescripcion para TikTok: titulo en mayusculas con emojis, 1-2 frases breves con lo esencial (solo datos verificados, busca en la web), pregunta final al publico y 6-8 hashtags (tema, jugador/equipo, competicion, #ParaTi #FYP).",
+   "estado": "pendiente"
   }
  ],
- "info_hoy": 1
+ "info_hoy": 2
 }
